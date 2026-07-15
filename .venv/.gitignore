@@ -1,0 +1,36 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Sphinx
+build/
+doctrees/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.idx
+*.ilg
+*.ind
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Generated diagrams
+*.svg
+*.png
+
+# Windows
+Thumbs.db

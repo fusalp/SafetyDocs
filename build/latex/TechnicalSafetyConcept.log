@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.7.15)  15 JUL 2026 11:39
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.5) (preloaded format=xelatex 2026.7.15)  15 JUL 2026 22:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -175,60 +175,102 @@ File: gloss-english.ldf polyglossia: module for English
 
 Package polyglossia Info: Default language is english
 
-(C:\Program Files\MiKTeX\tex/latex/tex-gyre\tgtermes.sty
-Package: tgtermes 2009/09/27 v1.2 TeX Gyre Termes as default roman family
 
-(C:\Program Files\MiKTeX\tex/latex/kvoptions\kvoptions.sty
-Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+Package fontspec Info: 
+(fontspec)             Font family 'FreeSerif(0)' created for font 'FreeSerif'
+(fontspec)             with options [Extension = .otf,UprightFont =
+(fontspec)             *,ItalicFont = *Italic,BoldFont = *Bold,BoldItalicFont
+(fontspec)             = *BoldItalic].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"[FreeSerif.otf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"[FreeSerif.otf]/OT:script=latn;language=dflt;+smcp;"
 
-(C:\Program Files\MiKTeX\tex/latex/graphics\keyval.sty
-Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
-\KV@toks@=\toks22
-)
-(C:\Program Files\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
-Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
-)
-(C:\Program Files\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
-Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-)))
-(C:\Program Files\MiKTeX\tex/latex/tex-gyre\tgheros.sty
-Package: tgheros 2009/09/27 v1.2 TeX Gyre Heros as default sans serif family
-)
-(C:\Program Files\MiKTeX\tex/latex/lm\lmodern.sty
-Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
-LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
-LaTeX Font Info:    Overwriting symbol font `letters' in version `normal'
-(Font)                  OML/cmm/m/it --> OML/lmm/m/it on input line 23.
-LaTeX Font Info:    Overwriting symbol font `symbols' in version `normal'
-(Font)                  OMS/cmsy/m/n --> OMS/lmsy/m/n on input line 24.
-LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `normal'
-(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 25.
-LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 26.
-LaTeX Font Info:    Overwriting symbol font `letters' in version `bold'
-(Font)                  OML/cmm/b/it --> OML/lmm/b/it on input line 27.
-LaTeX Font Info:    Overwriting symbol font `symbols' in version `bold'
-(Font)                  OMS/cmsy/b/n --> OMS/lmsy/b/n on input line 28.
-LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
-(Font)                  OMX/cmex/m/n --> OMX/lmex/m/n on input line 29.
-LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 31.
-LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> OT1/lmss/m/n on input line 32.
-LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> OT1/lmr/m/it on input line 33.
-LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 34.
-LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `bold'
-(Font)                  OT1/cmr/bx/n --> OT1/lmr/bx/n on input line 35.
-LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> OT1/lmss/bx/n on input line 36.
-LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
-LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
-)
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"[FreeSerifBold.otf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"[FreeSerifBold.otf]/OT:script=latn;language=dflt;+sm
+cp;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"[FreeSerifItalic.otf]/OT:script=latn;language=dflt;"
+
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"[FreeSerifBoldItalic.otf]/OT:script=latn;language=df
+lt;"
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'FreeSans(0)' created for font 'FreeSans'
+(fontspec)             with options [Extension = .otf,UprightFont =
+(fontspec)             *,ItalicFont = *Oblique,BoldFont = *Bold,BoldItalicFont
+(fontspec)             = *BoldOblique].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->"[FreeSans.otf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'small caps'  (m/sc) with NFSS spec.:
+(fontspec)             <->"[FreeSans.otf]/OT:script=latn;language=dflt;+smcp;"
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->"[FreeSansBold.otf]/OT:script=latn;language=dflt;"
+(fontspec)             - 'bold small caps'  (b/sc) with NFSS spec.:
+(fontspec)             <->"[FreeSansBold.otf]/OT:script=latn;language=dflt;+smc
+p;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->"[FreeSansOblique.otf]/OT:script=latn;language=dflt;"
+
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->"[FreeSansBoldOblique.otf]/OT:script=latn;language=df
+lt;"
+
+
+Package fontspec Info: 
+(fontspec)             FreeMono scale = 0.9.
+
+
+Package fontspec Info: 
+(fontspec)             FreeMono scale = 0.9.
+
+
+Package fontspec Info: 
+(fontspec)             FreeMonoBold scale = 0.9.
+
+
+Package fontspec Info: 
+(fontspec)             FreeMonoOblique scale = 0.9.
+
+
+Package fontspec Info: 
+(fontspec)             FreeMonoBoldOblique scale = 0.9.
+
+
+Package fontspec Info: 
+(fontspec)             Font family 'FreeMono(0)' created for font 'FreeMono'
+(fontspec)             with options [Scale=0.9,Extension = .otf,UprightFont =
+(fontspec)             *,ItalicFont = *Oblique,BoldFont = *Bold,BoldItalicFont
+(fontspec)             = *BoldOblique].
+(fontspec)              
+(fontspec)              This font family consists of the following NFSS
+(fontspec)             series/shapes:
+(fontspec)              
+(fontspec)             - 'normal' (m/n) with NFSS spec.:
+(fontspec)             <->s*[0.9]"[FreeMono.otf]/OT:script=latn;language=dflt;"
+
+(fontspec)             - 'bold' (b/n) with NFSS spec.:
+(fontspec)             <->s*[0.9]"[FreeMonoBold.otf]/OT:script=latn;language=df
+lt;"
+(fontspec)             - 'italic' (m/it) with NFSS spec.:
+(fontspec)             <->s*[0.9]"[FreeMonoOblique.otf]/OT:script=latn;language
+=dflt;"
+(fontspec)             - 'bold italic' (b/it) with NFSS spec.:
+(fontspec)             <->s*[0.9]"[FreeMonoBoldOblique.otf]/OT:script=latn;lang
+uage=dflt;"
+
 (C:\Program Files\MiKTeX\tex/latex/fncychap\fncychap.sty
 Package: fncychap 2007/07/30 v1.34 LaTeX package (Revised chapters)
 \RW=\skip54
@@ -243,6 +285,9 @@ Package: fncychap 2007/07/30 v1.34 LaTeX package (Revised chapters)
 ) (sphinx.sty
 Package: sphinx 2025/12/26 v9.1.0 Sphinx LaTeX package (sphinx-doc)
 
+(C:\Program Files\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
 (C:\Program Files\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
@@ -264,6 +309,16 @@ Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
+(C:\Program Files\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+
+(C:\Program Files\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
+\KV@toks@=\toks22
+)
+(C:\Program Files\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))
 (sphinxoptionshyperref.sty
 Package: sphinxoptionshyperref 2021/01/27 hyperref
 ) (sphinxoptionsgeometry.sty
@@ -702,13 +757,12 @@ Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 (C:\Program Files\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2026-06-17 v7.01r Hyperref: PDF Unicode definition (HO)
 )
-Package hyperref Info: Option `hyperindex' set `false' on input line 4070.
 Package hyperref Info: Option `unicode' set `true' on input line 4070.
 Package hyperref Info: Option `colorlinks' set `true' on input line 4070.
 Package hyperref Info: Option `breaklinks' set `true' on input line 4070.
 Package hyperref Info: Hyper figures OFF on input line 4199.
 Package hyperref Info: Link nesting OFF on input line 4204.
-Package hyperref Info: Hyper index OFF on input line 4209.
+Package hyperref Info: Hyper index ON on input line 4207.
 Package hyperref Info: Plain pages OFF on input line 4214.
 Package hyperref Info: Backreferencing OFF on input line 4219.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
@@ -734,7 +788,7 @@ Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 \Fld@charsize=\dimen312
 Package hyperref Info: Hyper figures OFF on input line 6091.
 Package hyperref Info: Link nesting OFF on input line 6096.
-Package hyperref Info: Hyper index OFF on input line 6101.
+Package hyperref Info: Hyper index ON on input line 6099.
 Package hyperref Info: backreferencing OFF on input line 6106.
 Package hyperref Info: Link coloring ON on input line 6109.
 Package hyperref Info: Link coloring with OCG OFF on input line 6116.
@@ -772,7 +826,18 @@ Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
 ))
 (sphinxmessages.sty
 Package: sphinxmessages 2019/01/04 v2.0 Localized LaTeX macros (Sphinx team)
-)
+) (C:\Program Files\MiKTeX\tex/latex/lastpage\lastpage.sty
+Package: lastpage 2025/08/14 v2.1h lastpage: 2.09 or 2e? (HMM)
+
+(C:\Program Files\MiKTeX\tex/latex/lastpage\lastpage2e.sty
+Package: lastpage2e 2025/08/14 v2.1h Decide which 2e lastpage version to use (H
+MM)
+
+(C:\Program Files\MiKTeX\tex/latex/lastpage\lastpagemodern.sty
+Package: lastpagemodern 2025-08-14 v2.1h Refers to last page's name (HMM; JPG)
+\c@lastpagecount=\count359
+) 
+))
 \@indexfile=\write4
 \openout4 = `TechnicalSafetyConcept.idx'.
 
@@ -781,26 +846,91 @@ Writing index file TechnicalSafetyConcept.idx
 (TechnicalSafetyConcept.aux)
 \openout1 = `TechnicalSafetyConcept.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 85.
-LaTeX Font Info:    ... okay on input line 85.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 154.
+LaTeX Font Info:    ... okay on input line 154.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup6
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 154.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 154.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 154.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 154.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 154.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 154.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 154.
+LaTeX Font Info:    Redeclaring math accent \check on input line 154.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 154.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 154.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 154.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 154.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 154.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 154.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/FreeSerif(0)/m/n on input line 154.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 154.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/FreeSerif(0)/m/n on input line 154.
+
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/FreeSerif(0)/m/n --> TU/FreeSerif(0)/m/n on input li
+ne 154.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/FreeSerif(0)/m/it on input line 154
+.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/FreeSerif(0)/b/n on input line 154.
+
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/FreeSans(0)/m/n on input line 154.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/FreeMono(0)/m/n on input line 154.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/FreeSerif(0)/m/n --> TU/FreeSerif(0)/b/n on input li
+ne 154.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/FreeSerif(0)/b/it on input line 15
+4.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/FreeSans(0)/b/n on input line 154.
+
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/FreeMono(0)/b/n on input line 154.
 
 (C:\Program Files\MiKTeX\tex/latex/fontawesome7\fontawesome7.sty
 Package: fontawesome7 2025/11/02 v7.1.0-1 Font Awesome 7
@@ -819,7 +949,7 @@ LaTeX Font Info:    Trying to load font information for TU+fontawesome7brands o
 n input line 64.
 
 (C:\Program Files\MiKTeX\tex/latex/fontawesome7\tufontawesome7brands.fd)))
-\c@literalblock=\count359
+\c@literalblock=\count360
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -855,121 +985,111 @@ n input line 64.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring ON on input line 85.
+Package hyperref Info: Link coloring ON on input line 154.
 (TechnicalSafetyConcept.out) (TechnicalSafetyConcept.out)
 \@outlinefile=\write5
 \openout5 = `TechnicalSafetyConcept.out'.
 
-Package hyperref Info: Option `pageanchor' set `false' on input line 88.
-LaTeX Font Info:    Font shape `TU/lmss/b/n' in size <10> not available
-(Font)              Font shape `TU/lmss/bx/n' tried instead on input line 88.
-LaTeX Font Info:    Font shape `TU/lmss/b/n' in size <24.88> not available
-(Font)              Font shape `TU/lmss/bx/n' tried instead on input line 88.
-LaTeX Font Info:    Font shape `TU/lmss/b/it' in size <10> not available
-(Font)              Font shape `TU/lmss/bx/it' tried instead on input line 88.
-LaTeX Font Info:    Font shape `TU/lmss/bx/it' in size <10> not available
-(Font)              Font shape `TU/lmss/bx/sl' tried instead on input line 88.
-LaTeX Font Info:    Font shape `TU/lmss/b/it' in size <17.28> not available
-(Font)              Font shape `TU/lmss/bx/it' tried instead on input line 88.
-LaTeX Font Info:    Font shape `TU/lmss/bx/it' in size <17.28> not available
-(Font)              Font shape `TU/lmss/bx/sl' tried instead on input line 88.
-LaTeX Font Info:    Font shape `TU/lmss/b/n' in size <17.28> not available
-(Font)              Font shape `TU/lmss/bx/n' tried instead on input line 88.
-LaTeX Font Info:    Font shape `TU/lmss/b/n' in size <12> not available
-(Font)              Font shape `TU/lmss/bx/n' tried instead on input line 88.
- [1
-
-]
-(TechnicalSafetyConcept.toc
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 3
+LaTeX Font Info:    Trying to load font information for U+msa on input line 186
 .
- (C:\Program Files\MiKTeX\tex/latex/lm\ot1lmr.fd
-File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 3
-.
-
-(C:\Program Files\MiKTeX\tex/latex/lm\omllmm.fd
-File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-3.
-
-(C:\Program Files\MiKTeX\tex/latex/lm\omslmsy.fd
-File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-3.
-
-(C:\Program Files\MiKTeX\tex/latex/lm\omxlmex.fd
-File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 3.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 3.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 3.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 3.
 
 (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 3.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 186
+.
 
 (C:\Program Files\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-))
+) [1
+
+]
+(TechnicalSafetyConcept.toc [2
+
+] [3])
 \tf@toc=\write6
 \openout6 = `TechnicalSafetyConcept.toc'.
 
- [1
-
-
-
-]
+ [4]
 Chapter 1.
-LaTeX Font Info:    Font shape `TU/lmss/b/n' in size <14.4> not available
-(Font)              Font shape `TU/lmss/bx/n' tried instead on input line 101.
-[1
-
-
-]
-Chapter 2.
-[2
-
-]
-Chapter 3.
-[3
-
-]
-Chapter 4.
-[4
-
-]
-Chapter 5.
 [5
 
-]
-Chapter 6.
-(TechnicalSafetyConcept.ind) [6
 
-] (TechnicalSafetyConcept.aux)
+] [6]
+Chapter 2.
+[7
+
+] [8] [9]
+Chapter 3.
+[10
+
+]
+LaTeX Font Info:    Font shape `TU/FreeMono(0)/m/n' will be
+(Font)              scaled to size 8.99994pt on input line 899.
+LaTeX Font Info:    Font shape `TU/FreeMono(0)/m/n' will be
+(Font)              scaled to size 4.49997pt on input line 899.
+ [11]
+Chapter 4.
+[12
+
+] [13]
+Chapter 5.
+[14
+
+]
+File: plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png Graphic file (type 
+bmp)
+<plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png>
+File: plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png Graphic file (type 
+bmp)
+<plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png>
+ [15] [16]
+File: plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png Graphic file (type 
+bmp)
+<plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png>
+ [17] [18]
+Chapter 6.
+[19
+
+] [20]
+Chapter 7.
+[21
+
+]
+File: plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53.png Graphic file (type 
+bmp)
+<plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53.png>
+ [22]
+Chapter 8.
+[23
+
+] [24] [25]
+Chapter 9.
+[26
+
+]
+Chapter 10.
+(TechnicalSafetyConcept.ind) [27
+
+]
+
+enddocument/afterlastpage (AED): lastpage setting LastPage.
+(TechnicalSafetyConcept.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-06-18>
  ***********
 Package rerunfilecheck Info: File `TechnicalSafetyConcept.out' has not changed.
 
-(rerunfilecheck)             Checksum: CF4A086BCCF086780C210AA503A70D95;3496.
+(rerunfilecheck)             Checksum: 6BD16C26A2DB1C41353BBECD09C345BA;17772.
  ) 
 Here is how much of TeX's memory you used:
- 20342 strings out of 402629
- 387872 string characters out of 5443474
- 864260 words of memory out of 5000000
- 49079 multiletter control sequences out of 15000+600000
- 640488 words of font info for 76 fonts, out of 8000000 for 9000
+ 20522 strings out of 402629
+ 396632 string characters out of 5443474
+ 904500 words of memory out of 5000000
+ 49250 multiletter control sequences out of 15000+600000
+ 630092 words of font info for 88 fonts, out of 8000000 for 9000
  1349 hyphenation exceptions out of 8191
- 74i,11n,82p,1213b,451s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 74i,13n,93p,1213b,670s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on TechnicalSafetyConcept.pdf (8 pages).
+Output written on TechnicalSafetyConcept.pdf (27 pages).

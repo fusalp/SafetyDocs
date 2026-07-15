@@ -1,0 +1,22 @@
+title Safety-Related Element Interaction
+
+skinparam shadowing false
+
+participant "Safety Application" as APP
+participant "Execution Environment" as HPEE
+participant "Safety Manager" as SM
+participant "Communication Services" as COM
+participant "Hardware Safety Services" as HSS
+
+APP -> HPEE : Heartbeat
+APP -> COM : Safety-related data
+
+HSS -> SM : Hardware error indication
+HPEE -> SM : Application supervision fault
+
+SM -> HPEE : Terminate / isolate application
+SM -> COM : Inhibit communication
+COM -> SM : Inhibition confirmed
+
+SM -> HSS : Reset request
+HSS -> SM : Reset status

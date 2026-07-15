@@ -53,23 +53,11 @@ INPUT C:\Users\lesze\AppData\Roaming\MiKTeX\tex\latex\polyglossia\gloss-latex.ld
 INPUT C:\Users\lesze\AppData\Roaming\MiKTeX\tex\latex\polyglossia\gloss-latex.ldf
 INPUT C:\Users\lesze\AppData\Roaming\MiKTeX\tex\latex\polyglossia\gloss-english.ldf
 INPUT C:\Users\lesze\AppData\Roaming\MiKTeX\tex\latex\polyglossia\gloss-english.ldf
-INPUT C:\Program Files\MiKTeX\tex\latex\tex-gyre\tgtermes.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\tex-gyre\tgtermes.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\kvoptions\kvoptions.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\kvoptions\kvoptions.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\graphics\keyval.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\graphics\keyval.sty
-INPUT C:\Program Files\MiKTeX\tex\generic\ltxcmds\ltxcmds.sty
-INPUT C:\Program Files\MiKTeX\tex\generic\ltxcmds\ltxcmds.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\kvsetkeys\kvsetkeys.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\kvsetkeys\kvsetkeys.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\tex-gyre\tgheros.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\tex-gyre\tgheros.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\lmodern.sty
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\lmodern.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\fncychap\fncychap.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\fncychap\fncychap.sty
 INPUT sphinx.sty
+INPUT C:\Program Files\MiKTeX\tex\generic\ltxcmds\ltxcmds.sty
+INPUT C:\Program Files\MiKTeX\tex\generic\ltxcmds\ltxcmds.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\xcolor\xcolor.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\xcolor\xcolor.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\graphics-cfg\color.cfg
@@ -81,6 +69,12 @@ INPUT C:\Program Files\MiKTeX\tex\latex\graphics-def\xetex.def
 INPUT C:\Program Files\MiKTeX\tex\latex\graphics\mathcolor.ltx
 INPUT C:\Program Files\MiKTeX\tex\latex\graphics\mathcolor.ltx
 INPUT C:\Program Files\MiKTeX\tex\latex\graphics\mathcolor.ltx
+INPUT C:\Program Files\MiKTeX\tex\latex\kvoptions\kvoptions.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\kvoptions\kvoptions.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\graphics\keyval.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\graphics\keyval.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\kvsetkeys\kvsetkeys.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\kvsetkeys\kvsetkeys.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\fontawesome7\fontawesome7.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\fontawesome7\fontawesome7.sty
 INPUT .\sphinxoptionshyperref.sty
@@ -233,6 +227,12 @@ INPUT C:\Program Files\MiKTeX\tex\latex\letltxmacro\letltxmacro.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\letltxmacro\letltxmacro.sty
 INPUT .\sphinxmessages.sty
 INPUT sphinxmessages.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\lastpage\lastpage.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\lastpage\lastpage.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\lastpage\lastpage2e.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\lastpage\lastpage2e.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\lastpage\lastpagemodern.sty
+INPUT C:\Program Files\MiKTeX\tex\latex\lastpage\lastpagemodern.sty
 OUTPUT TechnicalSafetyConcept.idx
 INPUT .\TechnicalSafetyConcept.aux
 INPUT .\TechnicalSafetyConcept.aux
@@ -257,31 +257,8 @@ INPUT TechnicalSafetyConcept.out
 INPUT .\TechnicalSafetyConcept.out
 INPUT .\TechnicalSafetyConcept.out
 OUTPUT TechnicalSafetyConcept.out
-INPUT .\TechnicalSafetyConcept.toc
-INPUT .\TechnicalSafetyConcept.toc
-INPUT TechnicalSafetyConcept.toc
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\ot1lmr.fd
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\ot1lmr.fd
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\ot1lmr.fd
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr7.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr5.tfm
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omllmm.fd
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omllmm.fd
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omllmm.fd
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi7.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi5.tfm
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omslmsy.fd
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omslmsy.fd
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omslmsy.fd
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy7.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy5.tfm
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omxlmex.fd
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omxlmex.fd
-INPUT C:\Program Files\MiKTeX\tex\latex\lm\omxlmex.fd
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmex10.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\cmextra\cmex7.tfm
 INPUT C:\Program Files\MiKTeX\tex\latex\amsfonts\umsa.fd
 INPUT C:\Program Files\MiKTeX\tex\latex\amsfonts\umsa.fd
 INPUT C:\Program Files\MiKTeX\tex\latex\amsfonts\umsa.fd
@@ -294,7 +271,34 @@ INPUT C:\Program Files\MiKTeX\tex\latex\amsfonts\umsb.fd
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
 INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm5.tfm
+INPUT .\TechnicalSafetyConcept.toc
+INPUT .\TechnicalSafetyConcept.toc
+INPUT TechnicalSafetyConcept.toc
 OUTPUT TechnicalSafetyConcept.toc
+INPUT .\plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png
+INPUT .\plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png
+INPUT .\plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png
+INPUT .\plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png
+INPUT .\plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png
+INPUT .\plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png
+INPUT .\plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png
+INPUT .\plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png
+INPUT .\plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png
+INPUT .\plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png
+INPUT .\plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png
+INPUT .\plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png
+INPUT .\plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png
+INPUT .\plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png
+INPUT .\plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png
+INPUT .\plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png
+INPUT .\plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png
+INPUT .\plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png
+INPUT .\plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53.png
+INPUT .\plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53.png
+INPUT .\plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53.png
+INPUT .\plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53.png
+INPUT .\plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53.png
+INPUT .\plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53.png
 INPUT .\TechnicalSafetyConcept.ind
 INPUT .\TechnicalSafetyConcept.ind
 INPUT TechnicalSafetyConcept.ind

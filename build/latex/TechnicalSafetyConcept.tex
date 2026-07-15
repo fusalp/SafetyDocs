@@ -10,12 +10,6 @@
 \newdimen\sphinxremdimen\sphinxremdimen = 10pt
 %% let collapsible pdf bookmarks panel have high depth per default
 \PassOptionsToPackage{bookmarksdepth=5}{hyperref}
-%% turn off hyperref patch of \index as sphinx.xdy xindy module takes care of
-%% suitable \hyperpage mark-up, working around hyperref-xindy incompatibility
-\PassOptionsToPackage{hyperindex=false}{hyperref}
-%% memoir class requires extra handling
-\makeatletter\@ifclassloaded{memoir}
-{\ifdefined\memhyperindexfalse\memhyperindexfalse\fi}{}\makeatother
 
 \PassOptionsToPackage{booktabs}{sphinx}
 \PassOptionsToPackage{colorrows}{sphinx}
@@ -32,15 +26,32 @@
 
 
 
-\usepackage{tgtermes}
-\usepackage{tgheros}
-\usepackage{lmodern}
-\renewcommand{\ttdefault}{lmtt}
+\setmainfont{FreeSerif}[
+  Extension      = .otf,
+  UprightFont    = *,
+  ItalicFont     = *Italic,
+  BoldFont       = *Bold,
+  BoldItalicFont = *BoldItalic
+]
+\setsansfont{FreeSans}[
+  Extension      = .otf,
+  UprightFont    = *,
+  ItalicFont     = *Oblique,
+  BoldFont       = *Bold,
+  BoldItalicFont = *BoldOblique,
+]
+\setmonofont{FreeMono}[Scale=0.9,
+  Extension      = .otf,
+  UprightFont    = *,
+  ItalicFont     = *Oblique,
+  BoldFont       = *Bold,
+  BoldItalicFont = *BoldOblique,
+]
 
 
 
 \usepackage[Bjarne]{fncychap}
-\usepackage{sphinx}
+\usepackage[,numfigreset=1,mathnumfig,mathnumsep={.}]{sphinx}
 
 \fvset{fontsize=auto}
 \usepackage{geometry}
@@ -56,38 +67,143 @@
 \addto\captionsenglish{\renewcommand{\contentsname}{Contents}}
 
 \usepackage{sphinxmessages}
-\setcounter{tocdepth}{1}
+\setcounter{tocdepth}{2}
 
 
 \usepackage{longtable}
 \usepackage{booktabs}
 \usepackage{array}
 \usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
 
 \definecolor{TSCBlue}{HTML}{17365D}
 \definecolor{TSCLightBlue}{HTML}{D9EAF7}
+\definecolor{TSCSuccess}{HTML}{D9EAD3}
+\definecolor{TSCWarning}{HTML}{FFF2CC}
+\definecolor{TSCDanger}{HTML}{F4CCCC}
+\definecolor{TSCGray}{HTML}{F2F2F2}
+\definecolor{TSCTextGray}{HTML}{555555}
 
-\usepackage{titlesec}
+\sphinxsetup{
+  verbatimwithframe=false,
+  VerbatimColor={named}{TSCGray},
+  TitleColor={named}{TSCBlue},
+  InnerLinkColor={named}{TSCBlue},
+  OuterLinkColor={named}{TSCBlue},
+  warningBgColor={named}{TSCWarning},
+  warningBorderColor={named}{TSCBlue}
+}
+
 \titleformat{\chapter}
   {\normalfont\huge\bfseries\color{TSCBlue}}
   {\thechapter}
   {1em}
   {}
 
+\titlespacing*{\chapter}{0pt}{-10pt}{24pt}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{TSCBlue}}
+  {\thesection}
+  {0.8em}
+  {}
+
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{TSCBlue}}
+  {\thesubsection}
+  {0.8em}
+  {}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Technical Safety Concept}
+\fancyhead[R]{\small High Performance Core System}
+\fancyfoot[L]{\small Version 0.1}
+\fancyfoot[C]{\small Internal}
+\fancyfoot[R]{\small Page \thepage\ of \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyhead[L]{\small Technical Safety Concept}
+  \fancyhead[R]{\small High Performance Core System}
+  \fancyfoot[L]{\small Version 0.1}
+  \fancyfoot[C]{\small Internal}
+  \fancyfoot[R]{\small Page \thepage\ of \pageref{LastPage}}
+  \renewcommand{\headrulewidth}{0.4pt}
+  \renewcommand{\footrulewidth}{0.4pt}
+}
+
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{6pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\raggedbottom
+
 
 \title{Technical Safety Concept}
 \date{Jul 15, 2026}
-\release{}
+\release{0.1}
 \author{Automotive Engineering Lab}
 \newcommand{\sphinxlogo}{\vbox{}}
-\renewcommand{\releasename}{}
+\renewcommand{\releasename}{Release}
 \makeindex
 \begin{document}
 
 \pagestyle{empty}
-\sphinxmaketitle
+
+\begin{titlepage}
+\centering
+\vspace*{2.0cm}
+
+{\Large\bfseries\color{TSCBlue}
+AUTOMOTIVE ENGINEERING LAB
+\par}
+
+\vspace{2.2cm}
+
+{\Huge\bfseries\color{TSCBlue}
+Technical Safety Concept
+\par}
+
+\vspace{0.6cm}
+
+{\Large
+High Performance Core System
+\par}
+
+\vspace{0.3cm}
+
+{\large
+Product Capability
+\par}
+
+\vfill
+
+\begin{tabular}{>{\bfseries}p{4.5cm}p{8cm}}
+Document ID: & TSC-PC-001 \\
+Version: & 0.1 \\
+Status: & Draft \\
+Maximum ASIL: & ASIL B \\
+Document Owner: & Functional Safety Team \\
+Classification: & Internal \\
+Standard: & ISO 26262:2018 \\
+\end{tabular}
+
+\vfill
+
+{\small Generated using SafetyDocs\par}
+\vspace{1cm}
+\end{titlepage}
+
 \pagestyle{plain}
-\sphinxtableofcontents
+
+\tableofcontents
+\clearpage
+
 \pagestyle{normal}
 \phantomsection\label{\detokenize{index::doc}}
 
@@ -95,302 +211,1928 @@
 \sphinxstepscope
 
 
-\chapter{Introduction}
-\label{\detokenize{introduction:introduction}}\label{\detokenize{introduction::doc}}
+\chapter{Document Control}
+\label{\detokenize{00_document_control:document-control}}\label{\detokenize{00_document_control::doc}}
 
 \section{Purpose}
-\label{\detokenize{introduction:purpose}}
+\label{\detokenize{00_document_control:purpose}}
 \sphinxAtStartPar
-This Technical Safety Concept (TSC) defines the technical realization of the Functional Safety Concept for the Product Capability according to ISO 26262.
+This chapter provides the administrative and configuration\sphinxhyphen{}management
+information for the Technical Safety Concept.
 
 \sphinxAtStartPar
-The document specifies:
+It identifies the document baseline, approval status, revision history,
+distribution and applicable source documents.
+
+
+\section{Document Information}
+\label{\detokenize{00_document_control:document-information}}
+\sphinxAtStartPar
+\sphinxstylestrong{Document title:} Technical Safety Concept\\
+\sphinxstylestrong{Product Capability:} High Performance Core System\\
+\sphinxstylestrong{Document ID:} TSC\sphinxhyphen{}PC\sphinxhyphen{}001\\
+\sphinxstylestrong{Version:} 0.1\\
+\sphinxstylestrong{Status:} Draft\\
+\sphinxstylestrong{Maximum ASIL:} ASIL B\\
+\sphinxstylestrong{Document owner:} Functional Safety Team\\
+\sphinxstylestrong{Organization:} Automotive Engineering Lab\\
+\sphinxstylestrong{Classification:} Internal\\
+\sphinxstylestrong{Release date:} TBD
+
+
+\section{Document Approval}
+\label{\detokenize{00_document_control:document-approval}}
+\sphinxAtStartPar
+\sphinxstylestrong{Functional Safety Manager:} TBD\\
+\sphinxstylestrong{System Architect:} TBD\\
+\sphinxstylestrong{Software Architect:} TBD\\
+\sphinxstylestrong{Hardware Architect:} TBD\\
+\sphinxstylestrong{Verification Lead:} TBD\\
+\sphinxstylestrong{Quality Assurance:} TBD
+
+
+\section{Revision History}
+\label{\detokenize{00_document_control:revision-history}}
+
+\subsection{Version 0.1}
+\label{\detokenize{00_document_control:version-0-1}}
+\sphinxAtStartPar
+\sphinxstylestrong{Date:} TBD\\
+\sphinxstylestrong{Author:} Functional Safety Team\\
+\sphinxstylestrong{Status:} Draft
+
+\sphinxAtStartPar
+Initial creation of the Product Capability Technical Safety Concept.
+
+
+\section{Change Log}
+\label{\detokenize{00_document_control:change-log}}
+
+\subsection{New Requirements}
+\label{\detokenize{00_document_control:new-requirements}}
+\sphinxAtStartPar
+The following requirements were introduced in this revision:
 \begin{itemize}
 \item {} 
 \sphinxAtStartPar
-Technical Safety Requirements
+FSR\_PC\_001
 
 \item {} 
 \sphinxAtStartPar
-Safety Mechanisms
+TSR\_PC\_001
 
 \item {} 
 \sphinxAtStartPar
-Technical Safety Architecture
+TSR\_PC\_002
 
 \item {} 
 \sphinxAtStartPar
-Verification Strategy
+TSR\_PC\_003
 
 \item {} 
 \sphinxAtStartPar
-Requirement Traceability
+VER\_PC\_001
+
+\item {} 
+\sphinxAtStartPar
+VER\_PC\_002
+
+\item {} 
+\sphinxAtStartPar
+VER\_PC\_003
+
+\end{itemize}
+
+
+\subsection{Updated Requirements}
+\label{\detokenize{00_document_control:updated-requirements}}
+\sphinxAtStartPar
+No requirements were updated in this revision.
+
+
+\subsection{Unchanged Requirements}
+\label{\detokenize{00_document_control:unchanged-requirements}}
+\sphinxAtStartPar
+Not applicable for the initial revision.
+
+
+\subsection{Deleted Requirements}
+\label{\detokenize{00_document_control:deleted-requirements}}
+\sphinxAtStartPar
+No requirements were deleted in this revision.
+
+
+\section{Distribution}
+\label{\detokenize{00_document_control:distribution}}
+\sphinxAtStartPar
+This document is distributed to:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+Functional Safety Management
+
+\item {} 
+\sphinxAtStartPar
+System Engineering
+
+\item {} 
+\sphinxAtStartPar
+Software Architecture
+
+\item {} 
+\sphinxAtStartPar
+Hardware Architecture
+
+\item {} 
+\sphinxAtStartPar
+Verification and Validation
+
+\item {} 
+\sphinxAtStartPar
+Quality Assurance
+
+\item {} 
+\sphinxAtStartPar
+Independent Reviewers
+
+\end{itemize}
+
+
+\section{Referenced Baseline}
+\label{\detokenize{00_document_control:referenced-baseline}}
+\sphinxAtStartPar
+\sphinxstylestrong{Functional Safety Concept:} FSC\sphinxhyphen{}PC\sphinxhyphen{}001, version TBD\\
+\sphinxstylestrong{System Requirements Specification:} SYS\sphinxhyphen{}RS\sphinxhyphen{}PC\sphinxhyphen{}001, version TBD\\
+\sphinxstylestrong{System Architecture Specification:} SYS\sphinxhyphen{}ARCH\sphinxhyphen{}PC\sphinxhyphen{}001, version TBD\\
+\sphinxstylestrong{Safety Plan:} SP\sphinxhyphen{}PC\sphinxhyphen{}001, version TBD\\
+\sphinxstylestrong{Hazard Analysis and Risk Assessment:} HARA\sphinxhyphen{}PC\sphinxhyphen{}001, version TBD\\
+\sphinxstylestrong{Verification Plan:} VP\sphinxhyphen{}PC\sphinxhyphen{}001, version TBD
+
+
+\section{Review Checklist}
+\label{\detokenize{00_document_control:review-checklist}}\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+{[} {]} Document identifier is correct.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Version and status are updated.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Source document baselines are identified.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Approval roles are assigned.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Requirement change log is consistent with the released baseline.
+
+\end{itemize}
+
+\sphinxstepscope
+
+
+\chapter{Introduction}
+\label{\detokenize{01_introduction:introduction}}\label{\detokenize{01_introduction::doc}}
+
+\section{Purpose of the Document}
+\label{\detokenize{01_introduction:purpose-of-the-document}}
+\sphinxAtStartPar
+This Technical Safety Concept defines the technical realization of the
+Functional Safety Requirements allocated to the High Performance Core System
+Product Capability.
+
+\sphinxAtStartPar
+The document describes:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+the Product Capability scope and boundary,
+
+\item {} 
+\sphinxAtStartPar
+the technical safety architecture,
+
+\item {} 
+\sphinxAtStartPar
+the interaction of safety\sphinxhyphen{}related elements,
+
+\item {} 
+\sphinxAtStartPar
+safety mechanisms,
+
+\item {} 
+\sphinxAtStartPar
+fault detection and fault mitigation,
+
+\item {} 
+\sphinxAtStartPar
+safe\sphinxhyphen{}state behavior,
+
+\item {} 
+\sphinxAtStartPar
+timing constraints,
+
+\item {} 
+\sphinxAtStartPar
+freedom from interference,
+
+\item {} 
+\sphinxAtStartPar
+Technical Safety Requirements,
+
+\item {} 
+\sphinxAtStartPar
+verification and validation criteria,
+
+\item {} 
+\sphinxAtStartPar
+traceability to input safety requirements.
 
 \end{itemize}
 
 
 \section{Scope}
-\label{\detokenize{introduction:scope}}
+\label{\detokenize{01_introduction:scope}}
 \sphinxAtStartPar
-The scope covers the complete Product Capability including:
+The scope of this document includes:
 \begin{itemize}
 \item {} 
 \sphinxAtStartPar
-High Performance Execution Environment
+High Performance Execution Environment,
 
 \item {} 
 \sphinxAtStartPar
-Safety Manager
+Safety Manager,
 
 \item {} 
 \sphinxAtStartPar
-Communication Services
+Communication Services,
 
 \item {} 
 \sphinxAtStartPar
-Diagnostic Services
+Diagnostic Services,
 
 \item {} 
 \sphinxAtStartPar
-Hardware Safety Services
+Hardware Safety Services,
+
+\item {} 
+\sphinxAtStartPar
+platform\sphinxhyphen{}level monitoring and mitigation mechanisms,
+
+\item {} 
+\sphinxAtStartPar
+external safety\sphinxhyphen{}related interfaces.
+
+\end{itemize}
+
+\sphinxAtStartPar
+The following are outside the scope:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+vehicle\sphinxhyphen{}level Hazard Analysis and Risk Assessment,
+
+\item {} 
+\sphinxAtStartPar
+detailed software unit design,
+
+\item {} 
+\sphinxAtStartPar
+detailed hardware circuit implementation,
+
+\item {} 
+\sphinxAtStartPar
+manufacturing and production controls,
+
+\item {} 
+\sphinxAtStartPar
+service and decommissioning processes.
 
 \end{itemize}
 
 
+\section{Intended Audience}
+\label{\detokenize{01_introduction:intended-audience}}
+\sphinxAtStartPar
+This document is intended for:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+Functional Safety Managers,
+
+\item {} 
+\sphinxAtStartPar
+System Safety Engineers,
+
+\item {} 
+\sphinxAtStartPar
+System Architects,
+
+\item {} 
+\sphinxAtStartPar
+Software Architects,
+
+\item {} 
+\sphinxAtStartPar
+Hardware Architects,
+
+\item {} 
+\sphinxAtStartPar
+Integration Engineers,
+
+\item {} 
+\sphinxAtStartPar
+Verification and Validation Engineers,
+
+\item {} 
+\sphinxAtStartPar
+Confirmation Reviewers,
+
+\item {} 
+\sphinxAtStartPar
+Functional Safety Assessors.
+
+\end{itemize}
+
+
+\section{Document Organization}
+\label{\detokenize{01_introduction:document-organization}}
+\sphinxAtStartPar
+The document is organized as follows:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Document Control} defines document metadata and revision information.
+
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Introduction} defines purpose, scope and audience.
+
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Terminology} defines abbreviations, terms and conventions.
+
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Input Requirements} identifies source safety requirements and constraints.
+
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Product Capability Overview} defines the Product Capability boundary and architecture.
+
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Input Requirement Analysis} explains how input requirements are interpreted and allocated.
+
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Technical Safety Solution} defines the technical safety architecture, mechanisms and TSRs.
+
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Safety Validation} defines validation criteria, methods and results.
+
+\item {} 
+\sphinxAtStartPar
+\sphinxstylestrong{Appendices} contain traceability, assumptions, interfaces and supporting information.
+
+\end{itemize}
+
+
+\section{Contact and Further Information}
+\label{\detokenize{01_introduction:contact-and-further-information}}
+\sphinxAtStartPar
+Questions regarding this Technical Safety Concept shall be directed to:
+
+\sphinxAtStartPar
+\sphinxstylestrong{Document owner:} Functional Safety Team\\
+\sphinxstylestrong{Functional Safety Manager:} TBD\\
+\sphinxstylestrong{System Architect:} TBD\\
+\sphinxstylestrong{Project:} High Performance Core System
+
+
 \section{Applicable Standards}
-\label{\detokenize{introduction:applicable-standards}}\begin{itemize}
+\label{\detokenize{01_introduction:applicable-standards}}
+\sphinxAtStartPar
+This document is developed with consideration of:
+\begin{itemize}
 \item {} 
 \sphinxAtStartPar
-ISO 26262:2018
+ISO 26262:2018,
 
 \item {} 
 \sphinxAtStartPar
-ASPICE
+Automotive SPICE,
 
 \item {} 
 \sphinxAtStartPar
-Internal Safety Process
+applicable organizational development processes,
+
+\item {} 
+\sphinxAtStartPar
+applicable OEM and Tier 1 safety requirements.
+
+\end{itemize}
+
+
+\section{Requisite Documents}
+\label{\detokenize{01_introduction:requisite-documents}}
+\sphinxAtStartPar
+The following documents provide mandatory input:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+Hazard Analysis and Risk Assessment,
+
+\item {} 
+\sphinxAtStartPar
+Functional Safety Concept,
+
+\item {} 
+\sphinxAtStartPar
+Safety Plan,
+
+\item {} 
+\sphinxAtStartPar
+System Requirements Specification,
+
+\item {} 
+\sphinxAtStartPar
+System Architecture Specification,
+
+\item {} 
+\sphinxAtStartPar
+Hardware Safety Requirements,
+
+\item {} 
+\sphinxAtStartPar
+Software Safety Requirements,
+
+\item {} 
+\sphinxAtStartPar
+Interface Specifications,
+
+\item {} 
+\sphinxAtStartPar
+Verification and Validation Plan.
 
 \end{itemize}
 
 
 \section{Assumptions}
-\label{\detokenize{introduction:assumptions}}\begin{itemize}
+\label{\detokenize{01_introduction:assumptions}}
+\sphinxAtStartPar
+This document assumes that:
+\begin{itemize}
 \item {} 
 \sphinxAtStartPar
-Hardware diagnostics are available.
+allocated Functional Safety Requirements are approved,
 
 \item {} 
 \sphinxAtStartPar
-ECC is enabled.
+safety\sphinxhyphen{}relevant interfaces are identified,
 
 \item {} 
 \sphinxAtStartPar
-End\sphinxhyphen{}to\sphinxhyphen{}End protection is used.
+platform safety mechanisms are available,
 
 \item {} 
 \sphinxAtStartPar
-Watchdog supervision is available.
+required diagnostic coverage is achievable,
+
+\item {} 
+\sphinxAtStartPar
+the Product Capability architecture is sufficiently mature for technical safety design.
+
+\end{itemize}
+
+
+\section{Review Checklist}
+\label{\detokenize{01_introduction:review-checklist}}\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+{[} {]} Purpose is consistent with the project safety lifecycle.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Scope clearly defines included and excluded elements.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Intended audience is identified.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Applicable standards and source documents are current.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Assumptions are explicitly stated.
 
 \end{itemize}
 
 \sphinxstepscope
 
 
-\chapter{Technical Safety Architecture}
-\label{\detokenize{architecture:technical-safety-architecture}}\label{\detokenize{architecture::doc}}
+\chapter{Terminology}
+\label{\detokenize{02_terminology:terminology}}\label{\detokenize{02_terminology::doc}}
 
-\section{Architecture Overview}
-\label{\detokenize{architecture:architecture-overview}}
+\section{Abbreviations}
+\label{\detokenize{02_terminology:abbreviations}}
 \sphinxAtStartPar
-The Product Capability consists of the following logical elements:
+\sphinxstylestrong{ASIL}\\
+Automotive Safety Integrity Level
+
+\sphinxAtStartPar
+\sphinxstylestrong{DC}\\
+Diagnostic Coverage
+
+\sphinxAtStartPar
+\sphinxstylestrong{E2E}\\
+End\sphinxhyphen{}to\sphinxhyphen{}End Protection
+
+\sphinxAtStartPar
+\sphinxstylestrong{FCR}\\
+Fault Containment Region
+
+\sphinxAtStartPar
+\sphinxstylestrong{FDTI}\\
+Fault Detection Time Interval
+
+\sphinxAtStartPar
+\sphinxstylestrong{FFI}\\
+Freedom From Interference
+
+\sphinxAtStartPar
+\sphinxstylestrong{FHTI}\\
+Fault Handling Time Interval
+
+\sphinxAtStartPar
+\sphinxstylestrong{FSR}\\
+Functional Safety Requirement
+
+\sphinxAtStartPar
+\sphinxstylestrong{FTTI}\\
+Fault Tolerant Time Interval
+
+\sphinxAtStartPar
+\sphinxstylestrong{HPA}\\
+High Performance Architecture A
+
+\sphinxAtStartPar
+\sphinxstylestrong{HPB}\\
+High Performance Architecture B
+
+\sphinxAtStartPar
+\sphinxstylestrong{HPEE}\\
+High Performance Execution Environment
+
+\sphinxAtStartPar
+\sphinxstylestrong{MPU}\\
+Memory Protection Unit
+
+\sphinxAtStartPar
+\sphinxstylestrong{SM}\\
+Safety Mechanism
+
+\sphinxAtStartPar
+\sphinxstylestrong{TSC}\\
+Technical Safety Concept
+
+\sphinxAtStartPar
+\sphinxstylestrong{TSR}\\
+Technical Safety Requirement
+
+\sphinxAtStartPar
+\sphinxstylestrong{V\&V}\\
+Verification and Validation
+
+
+\section{Definitions}
+\label{\detokenize{02_terminology:definitions}}
+
+\subsection{Product Capability}
+\label{\detokenize{02_terminology:product-capability}}
+\sphinxAtStartPar
+A reusable product\sphinxhyphen{}level capability that provides technical functionality
+and safety\sphinxhyphen{}relevant services to one or more vehicle functions or system
+applications.
+
+
+\subsection{Safe State}
+\label{\detokenize{02_terminology:safe-state}}
+\sphinxAtStartPar
+A system state in which the allocated safety goals are not violated.
+
+\sphinxAtStartPar
+For this Product Capability, the principal safe state is fail silent,
+unless a requirement explicitly defines degraded or fail\sphinxhyphen{}operational behavior.
+
+
+\subsection{Degraded State}
+\label{\detokenize{02_terminology:degraded-state}}
+\sphinxAtStartPar
+A controlled operating state with reduced functionality while the safety goals
+remain satisfied.
+
+
+\subsection{Incorrect Software Execution}
+\label{\detokenize{02_terminology:incorrect-software-execution}}
+\sphinxAtStartPar
+A condition in which software continues to execute, but the produced result
+does not correspond to the nominal intended behavior.
+
+\sphinxAtStartPar
+Examples include:
 \begin{itemize}
 \item {} 
 \sphinxAtStartPar
-High Performance Execution Environment
+RAM corruption,
 
 \item {} 
 \sphinxAtStartPar
-Safety Manager
+instruction corruption,
 
 \item {} 
 \sphinxAtStartPar
-Communication Services
+incorrect control flow,
 
 \item {} 
 \sphinxAtStartPar
-Diagnostic Services
+unintended memory overwrite,
 
 \item {} 
 \sphinxAtStartPar
-Hardware Safety Services
+stale or inconsistent application data.
 
 \end{itemize}
+
+
+\subsection{Fail Silent}
+\label{\detokenize{02_terminology:fail-silent}}
+\sphinxAtStartPar
+A safety reaction in which the affected element prevents potentially faulty
+data or control output from being published to external interfaces.
+
+
+\subsection{Fault Containment Region}
+\label{\detokenize{02_terminology:fault-containment-region}}
+\sphinxAtStartPar
+An architectural region designed to prevent faults from propagating beyond
+a defined boundary.
+
+
+\section{Concepts}
+\label{\detokenize{02_terminology:concepts}}
+
+\subsection{Identification of Requirements}
+\label{\detokenize{02_terminology:identification-of-requirements}}
+\sphinxAtStartPar
+Requirements use the following identification convention:
+
+\begin{sphinxVerbatim}[commandchars=\\\{\}]
+FSR\PYGZus{}PC\PYGZus{}NNN
+TSR\PYGZus{}PC\PYGZus{}NNN
+SM\PYGZus{}PC\PYGZus{}NNN
+VER\PYGZus{}PC\PYGZus{}NNN
+ASM\PYGZus{}PC\PYGZus{}NNN
+\end{sphinxVerbatim}
+
+\sphinxstepscope
+
+
+\chapter{Input Requirements}
+\label{\detokenize{03_input_requirements:input-requirements}}\label{\detokenize{03_input_requirements::doc}}
+
+\section{Purpose}
+\label{\detokenize{03_input_requirements:purpose}}
+\sphinxAtStartPar
+This chapter identifies the safety\sphinxhyphen{}related inputs used to develop the
+Technical Safety Concept.
+
+\sphinxAtStartPar
+It establishes the baseline for deriving the Technical Safety Requirements
+and the technical safety solution.
+
+
+\section{Functional Safety Requirements}
+\label{\detokenize{03_input_requirements:functional-safety-requirements}}
+
+\subsection{FSR\_PC\_001 — Prevent Publication of Faulty Data}
+\label{\detokenize{03_input_requirements:fsr-pc-001-prevent-publication-of-faulty-data}}
+\sphinxAtStartPar
+\sphinxstylestrong{ASIL:} ASIL B\\
+\sphinxstylestrong{Status:} Approved\\
+\sphinxstylestrong{Source:} Functional Safety Concept
+
+\sphinxAtStartPar
+\sphinxstylestrong{Purpose}
+
+\sphinxAtStartPar
+Prevent incorrect application execution from causing corrupted or invalid
+safety\sphinxhyphen{}related data to propagate to external vehicle interfaces.
+
+\sphinxAtStartPar
+\sphinxstylestrong{Requirement}
+
+\sphinxAtStartPar
+The Product Capability shall ensure that faulty software execution does not
+result in the publication of incorrect safety\sphinxhyphen{}related data.
+
+\sphinxAtStartPar
+\sphinxstylestrong{Allocated to}
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+High Performance Execution Environment,
+
+\item {} 
+\sphinxAtStartPar
+Safety Manager,
+
+\item {} 
+\sphinxAtStartPar
+Communication Services.
+
+\end{itemize}
+
+
+\section{External Safety Requirements}
+\label{\detokenize{03_input_requirements:external-safety-requirements}}
+
+\subsection{EXT\_PC\_001 — External Watchdog Availability}
+\label{\detokenize{03_input_requirements:ext-pc-001-external-watchdog-availability}}
+\sphinxAtStartPar
+The platform shall provide an independent watchdog capable of triggering
+processor reset or external communication isolation.
+
+
+\subsection{EXT\_PC\_002 — Hardware Error Reporting}
+\label{\detokenize{03_input_requirements:ext-pc-002-hardware-error-reporting}}
+\sphinxAtStartPar
+The hardware platform shall report safety\sphinxhyphen{}related hardware errors to the
+Safety Manager.
+
+
+\subsection{EXT\_PC\_003 — Safe Communication Support}
+\label{\detokenize{03_input_requirements:ext-pc-003-safe-communication-support}}
+\sphinxAtStartPar
+The communication platform shall support safety\sphinxhyphen{}related data protection,
+including sequence monitoring, data integrity protection and timeout
+monitoring where required.
+
+
+\section{Design Constraints}
+\label{\detokenize{03_input_requirements:design-constraints}}
+\sphinxAtStartPar
+The following design constraints apply:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+HPA and HPB use the existing hardware platform.
+
+\item {} 
+\sphinxAtStartPar
+Safety\sphinxhyphen{}related applications execute within the platform execution environment.
+
+\item {} 
+\sphinxAtStartPar
+External communication is provided through the shared communication stack.
+
+\item {} 
+\sphinxAtStartPar
+The platform operating system provides process and memory separation.
+
+\item {} 
+\sphinxAtStartPar
+Hardware reset behavior is controlled by the Safety Manager.
+
+\item {} 
+\sphinxAtStartPar
+The Product Capability shall support fail\sphinxhyphen{}silent reaction.
+
+\item {} 
+\sphinxAtStartPar
+The minimum available supervision period is 100 ms.
+
+\item {} 
+\sphinxAtStartPar
+External interface isolation shall be deterministic.
+
+\end{itemize}
+
+
+\section{Assumptions and Dependencies}
+\label{\detokenize{03_input_requirements:assumptions-and-dependencies}}
+
+\subsection{ASM\_PC\_001 — MPU Availability}
+\label{\detokenize{03_input_requirements:asm-pc-001-mpu-availability}}
+\sphinxAtStartPar
+The operating system provides a correctly configured Memory Protection Unit.
+
+
+\subsection{ASM\_PC\_002 — ECC Availability}
+\label{\detokenize{03_input_requirements:asm-pc-002-ecc-availability}}
+\sphinxAtStartPar
+Safety\sphinxhyphen{}related memories use ECC or equivalent diagnostic mechanisms.
+
+
+\subsection{ASM\_PC\_003 — Watchdog Independence}
+\label{\detokenize{03_input_requirements:asm-pc-003-watchdog-independence}}
+\sphinxAtStartPar
+The watchdog is sufficiently independent from the supervised execution path.
+
+
+\subsection{ASM\_PC\_004 — Communication Isolation}
+\label{\detokenize{03_input_requirements:asm-pc-004-communication-isolation}}
+\sphinxAtStartPar
+The Communication Services can block publication of data from a faulty
+application.
+
+
+\subsection{ASM\_PC\_005 — Safety Manager Priority}
+\label{\detokenize{03_input_requirements:asm-pc-005-safety-manager-priority}}
+\sphinxAtStartPar
+The Safety Manager executes with sufficient priority to perform fault handling
+within the allocated FTTI.
+
+
+\section{Input Requirement Summary}
+\label{\detokenize{03_input_requirements:input-requirement-summary}}
+\sphinxAtStartPar
+The Technical Safety Concept is based on:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+1 Functional Safety Requirement,
+
+\item {} 
+\sphinxAtStartPar
+3 external safety requirements,
+
+\item {} 
+\sphinxAtStartPar
+6 design constraints,
+
+\item {} 
+\sphinxAtStartPar
+5 assumptions.
+
+\end{itemize}
+
+
+\section{Review Checklist}
+\label{\detokenize{03_input_requirements:review-checklist}}\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+{[} {]} All allocated Functional Safety Requirements are included.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} External safety requirements are identified.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Design constraints are complete.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Assumptions are justified and traceable.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Requirement sources and baselines are identified.
+
+\end{itemize}
+
+\sphinxstepscope
+
+
+\chapter{Product Capability Overview}
+\label{\detokenize{04_product_capability_overview:product-capability-overview}}\label{\detokenize{04_product_capability_overview::doc}}
+
+\section{Purpose}
+\label{\detokenize{04_product_capability_overview:purpose}}
+\sphinxAtStartPar
+This chapter describes the Product Capability that is the subject of this
+Technical Safety Concept.
+
+\sphinxAtStartPar
+It defines the boundary, decomposition, external interfaces, operational modes,
+safe states and fault\sphinxhyphen{}containment regions.
+
+
+\section{Product Capability Description}
+\label{\detokenize{04_product_capability_overview:product-capability-description}}
+\sphinxAtStartPar
+The High Performance Core System Product Capability provides a controlled
+execution environment for safety\sphinxhyphen{}related software applications.
+
+\sphinxAtStartPar
+The Product Capability is responsible for:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+execution of safety\sphinxhyphen{}related applications,
+
+\item {} 
+\sphinxAtStartPar
+supervision of application execution,
+
+\item {} 
+\sphinxAtStartPar
+detection of hardware and software faults,
+
+\item {} 
+\sphinxAtStartPar
+mitigation of detected faults,
+
+\item {} 
+\sphinxAtStartPar
+prevention of faulty external communication,
+
+\item {} 
+\sphinxAtStartPar
+diagnostic reporting,
+
+\item {} 
+\sphinxAtStartPar
+transition to safe or degraded states.
+
+\end{itemize}
+
+
+\section{Product Boundary}
+\label{\detokenize{04_product_capability_overview:product-boundary}}
+
+\subsection{Included Elements}
+\label{\detokenize{04_product_capability_overview:included-elements}}
+\sphinxAtStartPar
+The Product Capability includes:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+High Performance Execution Environment,
+
+\item {} 
+\sphinxAtStartPar
+Safety Manager,
+
+\item {} 
+\sphinxAtStartPar
+Communication Services,
+
+\item {} 
+\sphinxAtStartPar
+Diagnostic Services,
+
+\item {} 
+\sphinxAtStartPar
+Hardware Safety Services,
+
+\item {} 
+\sphinxAtStartPar
+software supervision services,
+
+\item {} 
+\sphinxAtStartPar
+fault\sphinxhyphen{}handling services,
+
+\item {} 
+\sphinxAtStartPar
+communication isolation mechanisms.
+
+\end{itemize}
+
+
+\subsection{Excluded Elements}
+\label{\detokenize{04_product_capability_overview:excluded-elements}}
+\sphinxAtStartPar
+The following elements are outside the Product Capability boundary:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+vehicle\sphinxhyphen{}level functions,
+
+\item {} 
+\sphinxAtStartPar
+vehicle sensors and actuators,
+
+\item {} 
+\sphinxAtStartPar
+vehicle power supply,
+
+\item {} 
+\sphinxAtStartPar
+external ECUs,
+
+\item {} 
+\sphinxAtStartPar
+backend services,
+
+\item {} 
+\sphinxAtStartPar
+vehicle\sphinxhyphen{}level fallback strategy.
+
+\end{itemize}
+
+
+\section{System Context}
+\label{\detokenize{04_product_capability_overview:system-context}}
+\noindent\sphinxincludegraphics{{plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4}.png}
+
+
+\section{Product Decomposition}
+\label{\detokenize{04_product_capability_overview:product-decomposition}}
+\noindent\sphinxincludegraphics{{plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4}.png}
+
+
+\section{External Interfaces}
+\label{\detokenize{04_product_capability_overview:external-interfaces}}
+
+\subsection{Vehicle Communication Interface}
+\label{\detokenize{04_product_capability_overview:vehicle-communication-interface}}
+\sphinxAtStartPar
+\sphinxstylestrong{Direction:} Input and output\\
+\sphinxstylestrong{Technology:} CAN, CAN FD or Ethernet\\
+\sphinxstylestrong{Safety relevance:} Yes
+
+\sphinxAtStartPar
+The interface carries safety\sphinxhyphen{}related application data and supervision
+information.
+
+
+\subsection{Diagnostic Interface}
+\label{\detokenize{04_product_capability_overview:diagnostic-interface}}
+\sphinxAtStartPar
+\sphinxstylestrong{Direction:} Input and output\\
+\sphinxstylestrong{Technology:} UDS or platform\sphinxhyphen{}specific diagnostic service\\
+\sphinxstylestrong{Safety relevance:} Yes
+
+\sphinxAtStartPar
+The interface provides diagnostic information, fault status and recovery
+commands.
+
+
+\subsection{Hardware Fault Interface}
+\label{\detokenize{04_product_capability_overview:hardware-fault-interface}}
+\sphinxAtStartPar
+\sphinxstylestrong{Direction:} Input\\
+\sphinxstylestrong{Technology:} Interrupt, error status register or hardware event\\
+\sphinxstylestrong{Safety relevance:} Yes
+
+\sphinxAtStartPar
+The interface reports hardware faults to the Safety Manager.
+
+
+\subsection{Watchdog Interface}
+\label{\detokenize{04_product_capability_overview:watchdog-interface}}
+\sphinxAtStartPar
+\sphinxstylestrong{Direction:} Output\\
+\sphinxstylestrong{Safety relevance:} Yes
+
+\sphinxAtStartPar
+The interface is used to trigger reset or external fault reaction when local
+mitigation is not sufficient.
+
+
+\section{Operational Modes}
+\label{\detokenize{04_product_capability_overview:operational-modes}}
+
+\subsection{Startup}
+\label{\detokenize{04_product_capability_overview:startup}}
+\sphinxAtStartPar
+The Product Capability performs initialization, self\sphinxhyphen{}test, configuration
+validation and safety mechanism activation.
+
+
+\subsection{Normal Operation}
+\label{\detokenize{04_product_capability_overview:normal-operation}}
+\sphinxAtStartPar
+All required safety mechanisms are active and safety\sphinxhyphen{}related applications are
+permitted to publish data.
+
+
+\subsection{Degraded Operation}
+\label{\detokenize{04_product_capability_overview:degraded-operation}}
+\sphinxAtStartPar
+The Product Capability provides limited functionality while maintaining the
+allocated safety goals.
+
+
+\subsection{Safe State}
+\label{\detokenize{04_product_capability_overview:safe-state}}
+\sphinxAtStartPar
+Potentially faulty application data is prevented from being published.
+Affected functions are disabled or isolated.
+
+
+\subsection{Reset and Recovery}
+\label{\detokenize{04_product_capability_overview:reset-and-recovery}}
+\sphinxAtStartPar
+The Product Capability performs a controlled restart where permitted by the
+safety concept.
+
+
+\section{Safe State and Degraded States}
+\label{\detokenize{04_product_capability_overview:safe-state-and-degraded-states}}
+\sphinxAtStartPar
+The primary safe state is:
+
+\begin{sphinxVerbatim}[commandchars=\\\{\}]
+Fail Silent
+\end{sphinxVerbatim}
+
+\sphinxAtStartPar
+The safe state includes:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+blocking external publication from faulty applications,
+
+\item {} 
+\sphinxAtStartPar
+invalidating affected outputs,
+
+\item {} 
+\sphinxAtStartPar
+recording diagnostic information,
+
+\item {} 
+\sphinxAtStartPar
+notifying the Safety Manager,
+
+\item {} 
+\sphinxAtStartPar
+initiating reset if required.
+
+\end{itemize}
+
+\sphinxAtStartPar
+A degraded state may be used only when explicitly permitted by the allocated
+Functional Safety Requirement.
 
 
 \section{Fault Containment Regions}
-\label{\detokenize{architecture:fault-containment-regions}}\begin{itemize}
-\item {} 
+\label{\detokenize{04_product_capability_overview:fault-containment-regions}}
+\noindent\sphinxincludegraphics{{plantuml-3907c652d96db4b099922a946fa60b0b6745253c}.png}
+
 \sphinxAtStartPar
-HPA
-
-\item {} 
-\sphinxAtStartPar
-HPB
-
-\item {} 
-\sphinxAtStartPar
-Communication Stack
-
-\item {} 
-\sphinxAtStartPar
-Safety Manager
-
-\end{itemize}
-
-
-\section{Safety Mechanisms}
-\label{\detokenize{architecture:safety-mechanisms}}\begin{itemize}
-\item {} 
-\sphinxAtStartPar
-Software Supervision
-
-\item {} 
-\sphinxAtStartPar
-Memory ECC
-
-\item {} 
-\sphinxAtStartPar
-MPU
-
-\item {} 
-\sphinxAtStartPar
-Watchdog
-
-\item {} 
-\sphinxAtStartPar
-End\sphinxhyphen{}to\sphinxhyphen{}End Protection
-
-\end{itemize}
-
-\sphinxstepscope
-
-
-\chapter{Technical Safety Requirements}
-\label{\detokenize{requirements:technical-safety-requirements}}\label{\detokenize{requirements::doc}}
-
-\section{Functional Safety Requirements}
-\label{\detokenize{requirements:functional-safety-requirements}}
-
-\section{Technical Safety Requirements}
-\label{\detokenize{requirements:id1}}
-
-\section{Functional Safety Requirement List}
-\label{\detokenize{requirements:functional-safety-requirement-list}}\phantomsection\label{\detokenize{requirements:needlist-requirements-0}}
-\begin{DUlineblock}{0em}
-\item[] FSR\_PC\_001: Prevent publication of faulty data (approved)
-\end{DUlineblock}
-
-
-\section{Technical Safety Requirement List}
-\label{\detokenize{requirements:technical-safety-requirement-list}}\phantomsection\label{\detokenize{requirements:needlist-requirements-1}}
-\begin{DUlineblock}{0em}
-\item[] TSR\_PC\_001: Detect incorrect software execution (approved)
-\item[] TSR\_PC\_002: Prevent faulty communication (approved)
-\end{DUlineblock}
-
-\sphinxstepscope
-
-
-\chapter{Verification}
-\label{\detokenize{verification:verification}}\label{\detokenize{verification::doc}}
-
-\section{Verification Strategy}
-\label{\detokenize{verification:verification-strategy}}
-\sphinxAtStartPar
-The Technical Safety Requirements shall be verified by:
+The following Fault Containment Regions are defined:
 \begin{itemize}
 \item {} 
 \sphinxAtStartPar
-Review
+FCR\sphinxhyphen{}1: High Performance Execution Environment,
 
 \item {} 
 \sphinxAtStartPar
-Analysis
+FCR\sphinxhyphen{}2: Communication Services,
 
 \item {} 
 \sphinxAtStartPar
-Unit test
+FCR\sphinxhyphen{}3: Safety Manager,
 
 \item {} 
 \sphinxAtStartPar
-Integration test
+FCR\sphinxhyphen{}4: Hardware Safety Services,
 
 \item {} 
 \sphinxAtStartPar
-Fault injection
+FCR\sphinxhyphen{}5: Diagnostic Services.
+
+\end{itemize}
+
+
+\section{Architectural Assumptions}
+\label{\detokenize{04_product_capability_overview:architectural-assumptions}}\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+Hardware diagnostic mechanisms are enabled.
+
+\item {} 
+\sphinxAtStartPar
+Application memory is protected.
+
+\item {} 
+\sphinxAtStartPar
+The Safety Manager is sufficiently independent.
+
+\item {} 
+\sphinxAtStartPar
+Communication can be inhibited without uncontrolled delay.
+
+\item {} 
+\sphinxAtStartPar
+Safety\sphinxhyphen{}related fault indications are not masked by lower\sphinxhyphen{}priority software.
+
+\item {} 
+\sphinxAtStartPar
+Timing sources used for supervision are trustworthy.
+
+\end{itemize}
+
+
+\section{Review Checklist}
+\label{\detokenize{04_product_capability_overview:review-checklist}}\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+{[} {]} Product boundary is explicit.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Included and excluded elements are identified.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} All external interfaces are documented.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Operational modes are complete.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Safe state is defined.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Fault Containment Regions are identified.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Diagrams are consistent with the system architecture.
+
+\end{itemize}
+
+\sphinxstepscope
+
+
+\chapter{Input Requirement Analysis}
+\label{\detokenize{05_input_requirement_analysis:input-requirement-analysis}}\label{\detokenize{05_input_requirement_analysis::doc}}
+
+\section{Purpose}
+\label{\detokenize{05_input_requirement_analysis:purpose}}
+\sphinxAtStartPar
+This chapter analyses the input safety requirements and explains how they are
+interpreted, decomposed and allocated to the Product Capability elements.
+
+
+\section{Requirement Interpretation}
+\label{\detokenize{05_input_requirement_analysis:requirement-interpretation}}
+\sphinxAtStartPar
+FSR\_PC\_001 requires prevention of faulty data publication.
+
+\sphinxAtStartPar
+This requirement covers at least two classes of fault:
+\begin{enumerate}
+\sphinxsetlistlabels{\arabic}{enumi}{enumii}{}{.}%
+\item {} 
+\sphinxAtStartPar
+lack of application execution,
+
+\item {} 
+\sphinxAtStartPar
+incorrect application execution.
+
+\end{enumerate}
+
+\sphinxAtStartPar
+Incorrect execution includes cases where the application remains active but
+produces an incorrect result.
+
+\sphinxAtStartPar
+The Product Capability shall therefore provide:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+execution supervision,
+
+\item {} 
+\sphinxAtStartPar
+control\sphinxhyphen{}flow or heartbeat supervision,
+
+\item {} 
+\sphinxAtStartPar
+memory protection,
+
+\item {} 
+\sphinxAtStartPar
+hardware error reporting,
+
+\item {} 
+\sphinxAtStartPar
+output data invalidation,
+
+\item {} 
+\sphinxAtStartPar
+communication isolation,
+
+\item {} 
+\sphinxAtStartPar
+deterministic fault mitigation.
+
+\end{itemize}
+
+
+\section{Requirement Allocation}
+\label{\detokenize{05_input_requirement_analysis:requirement-allocation}}
+\sphinxAtStartPar
+FSR\_PC\_001 is allocated as follows:
+
+\sphinxAtStartPar
+\sphinxstylestrong{High Performance Execution Environment}
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+supervise application execution,
+
+\item {} 
+\sphinxAtStartPar
+detect missing or incorrect execution,
+
+\item {} 
+\sphinxAtStartPar
+isolate faulty applications.
+
+\end{itemize}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Safety Manager}
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+collect fault indications,
+
+\item {} 
+\sphinxAtStartPar
+coordinate mitigation,
+
+\item {} 
+\sphinxAtStartPar
+request reset or safe\sphinxhyphen{}state transition.
+
+\end{itemize}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Communication Services}
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+prevent faulty data publication,
+
+\item {} 
+\sphinxAtStartPar
+invalidate queued data,
+
+\item {} 
+\sphinxAtStartPar
+inhibit affected external interfaces.
+
+\end{itemize}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Hardware Safety Services}
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+report hardware errors,
+
+\item {} 
+\sphinxAtStartPar
+provide ECC, watchdog and error signaling.
+
+\end{itemize}
+
+
+\section{Derived Technical Safety Needs}
+\label{\detokenize{05_input_requirement_analysis:derived-technical-safety-needs}}
+\sphinxAtStartPar
+The following technical safety needs are derived:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+detection of incorrect software execution,
+
+\item {} 
+\sphinxAtStartPar
+detection of missing software execution,
+
+\item {} 
+\sphinxAtStartPar
+prevention of external publication,
+
+\item {} 
+\sphinxAtStartPar
+deterministic fault reaction,
+
+\item {} 
+\sphinxAtStartPar
+reporting of faults,
+
+\item {} 
+\sphinxAtStartPar
+reset escalation,
+
+\item {} 
+\sphinxAtStartPar
+protection against fault propagation.
+
+\end{itemize}
+
+
+\section{Timing Analysis}
+\label{\detokenize{05_input_requirement_analysis:timing-analysis}}
+\sphinxAtStartPar
+The allocated FTTI is 160 ms for faults resulting in incorrect software
+execution.
+
+\sphinxAtStartPar
+The timing chain is decomposed into:
+
+\begin{sphinxVerbatim}[commandchars=\\\{\}]
+Fault occurrence
+  +
+Fault detection time
+  +
+Fault communication time
+  +
+Fault decision time
+  +
+Mitigation time
+  ≤
+160 ms
+\end{sphinxVerbatim}
+
+\sphinxstepscope
+
+
+\chapter{Technical Safety Solution}
+\label{\detokenize{06_technical_safety_solution:technical-safety-solution}}\label{\detokenize{06_technical_safety_solution::doc}}
+
+\section{\{\{ REQUIREMENT\_ID \}\} — \{\{ TITLE \}\}}
+\label{\detokenize{06_technical_safety_solution:requirement-id-title}}
+\sphinxAtStartPar
+\sphinxstylestrong{Status:} \{\{ STATUS \}\}\\
+\sphinxstylestrong{ASIL:} \{\{ ASIL \}\}\\
+\sphinxstylestrong{Owner:} \{\{ OWNER \}\}\\
+\sphinxstylestrong{Allocation:} \{\{ ALLOCATION \}\}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Purpose}
+
+\sphinxAtStartPar
+\{\{ PURPOSE \}\}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Requirement}
+
+\sphinxAtStartPar
+\{\{ REQUIREMENT\_TEXT \}\}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Parent Requirement}
+
+\sphinxAtStartPar
+\{\{ PARENT \}\}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Safety Mechanism}
+
+\sphinxAtStartPar
+\{\{ SAFETY\_MECHANISM \}\}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Verification Method}
+
+\sphinxAtStartPar
+\{\{ VERIFICATION\_METHOD \}\}
+
+\sphinxAtStartPar
+\sphinxstylestrong{FTTI}
+
+\sphinxAtStartPar
+\{\{ FTTI \}\}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Rationale}
+
+\sphinxAtStartPar
+\{\{ RATIONALE \}\}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Traceability}
+
+\sphinxAtStartPar
+\{\{ TRACEABILITY \}\}
+
+
+\section{Purpose}
+\label{\detokenize{06_technical_safety_solution:purpose}}
+\sphinxAtStartPar
+This chapter defines the technical safety architecture and the Technical Safety
+Requirements used to satisfy the allocated Functional Safety Requirements.
+
+
+\section{Safety Architecture Overview}
+\label{\detokenize{06_technical_safety_solution:safety-architecture-overview}}
+\sphinxAtStartPar
+The safety architecture uses layered fault detection and mitigation.
+
+\sphinxAtStartPar
+The main principles are:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+prevention of fault propagation,
+
+\item {} 
+\sphinxAtStartPar
+independent fault supervision,
+
+\item {} 
+\sphinxAtStartPar
+fail\sphinxhyphen{}silent external behavior,
+
+\item {} 
+\sphinxAtStartPar
+escalation to reset when local mitigation is insufficient,
+
+\item {} 
+\sphinxAtStartPar
+separation of application execution and fault handling.
+
+\end{itemize}
+
+
+\section{Element Interaction}
+\label{\detokenize{06_technical_safety_solution:element-interaction}}
+\noindent\sphinxincludegraphics{{plantuml-b39e67e8fc67ef2c07ca1bde1cb3da86153edb53}.png}
+
+\sphinxstepscope
+
+
+\chapter{Safety Validation}
+\label{\detokenize{07_safety_validation:safety-validation}}\label{\detokenize{07_safety_validation::doc}}
+
+\section{Purpose}
+\label{\detokenize{07_safety_validation:purpose}}
+\sphinxAtStartPar
+This chapter defines the validation criteria, validation strategy, validation
+environment and validation results for the Technical Safety Concept.
+
+
+\section{Validation Strategy}
+\label{\detokenize{07_safety_validation:validation-strategy}}
+\sphinxAtStartPar
+The Technical Safety Concept shall be validated using a combination of:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+review,
+
+\item {} 
+\sphinxAtStartPar
+requirements analysis,
+
+\item {} 
+\sphinxAtStartPar
+architecture analysis,
+
+\item {} 
+\sphinxAtStartPar
+timing analysis,
+
+\item {} 
+\sphinxAtStartPar
+integration testing,
+
+\item {} 
+\sphinxAtStartPar
+system testing,
+
+\item {} 
+\sphinxAtStartPar
+fault injection,
+
+\item {} 
+\sphinxAtStartPar
+traceability analysis.
+
+\end{itemize}
+
+
+\section{Validation Criteria}
+\label{\detokenize{07_safety_validation:validation-criteria}}
+\sphinxAtStartPar
+The TSC is considered valid when:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+all allocated Functional Safety Requirements are covered,
+
+\item {} 
+\sphinxAtStartPar
+every Technical Safety Requirement has an identified parent,
+
+\item {} 
+\sphinxAtStartPar
+every Technical Safety Requirement has an allocation,
+
+\item {} 
+\sphinxAtStartPar
+safety mechanisms are defined,
+
+\item {} 
+\sphinxAtStartPar
+timing constraints satisfy the allocated FTTI,
+
+\item {} 
+\sphinxAtStartPar
+safe\sphinxhyphen{}state behavior is deterministic,
+
+\item {} 
+\sphinxAtStartPar
+verification methods are assigned,
+
+\item {} 
+\sphinxAtStartPar
+no unresolved critical safety findings remain.
+
+\end{itemize}
+
+
+\section{Validation Environment}
+\label{\detokenize{07_safety_validation:validation-environment}}
+\sphinxAtStartPar
+The validation environment includes:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+representative hardware platform,
+
+\item {} 
+\sphinxAtStartPar
+production\sphinxhyphen{}intent operating system,
+
+\item {} 
+\sphinxAtStartPar
+production\sphinxhyphen{}intent communication stack,
+
+\item {} 
+\sphinxAtStartPar
+application supervision framework,
+
+\item {} 
+\sphinxAtStartPar
+Safety Manager,
+
+\item {} 
+\sphinxAtStartPar
+diagnostic interface,
+
+\item {} 
+\sphinxAtStartPar
+fault injection capability,
+
+\item {} 
+\sphinxAtStartPar
+CAN or Ethernet monitoring tools.
 
 \end{itemize}
 
 
 \section{Verification Items}
-\label{\detokenize{verification:verification-items}}
+\label{\detokenize{07_safety_validation:verification-items}}
 
-\section{Verification Item List}
-\label{\detokenize{verification:verification-item-list}}\phantomsection\label{\detokenize{verification:needlist-verification-0}}
-\begin{DUlineblock}{0em}
-\item[] VER\_PC\_001: Verify incorrect SW execution detection (approved)
-\item[] VER\_PC\_002: Verify fail\sphinxhyphen{}silent communication (approved)
-\end{DUlineblock}
+\subsection{VER\_PC\_001 — Verify Incorrect Execution Detection}
+\label{\detokenize{07_safety_validation:ver-pc-001-verify-incorrect-execution-detection}}
+\sphinxAtStartPar
+\sphinxstylestrong{Method:} Analysis and fault injection\\
+\sphinxstylestrong{Verifies:} TSR\_PC\_001
+
+\sphinxAtStartPar
+\sphinxstylestrong{Purpose}
+
+\sphinxAtStartPar
+Confirm that incorrect application execution is detected and mitigated within
+160 ms.
+
+\sphinxAtStartPar
+\sphinxstylestrong{Acceptance Criteria}
+
+\sphinxAtStartPar
+The total measured detection and mitigation time shall not exceed 160 ms.
+
+\sphinxAtStartPar
+\sphinxstylestrong{Test Conditions}
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+corrupted application state,
+
+\item {} 
+\sphinxAtStartPar
+missed heartbeat,
+
+\item {} 
+\sphinxAtStartPar
+execution delay,
+
+\item {} 
+\sphinxAtStartPar
+memory protection violation,
+
+\item {} 
+\sphinxAtStartPar
+injected hardware error.
+
+\end{itemize}
+
+\sphinxAtStartPar
+\sphinxstylestrong{Expected Result}
+
+\sphinxAtStartPar
+The faulty application is isolated and communication is inhibited.
+
+
+\subsection{VER\_PC\_002 — Verify Fail\sphinxhyphen{}Silent Communication}
+\label{\detokenize{07_safety_validation:ver-pc-002-verify-fail-silent-communication}}
+\sphinxAtStartPar
+\sphinxstylestrong{Method:} Integration test and fault injection\\
+\sphinxstylestrong{Verifies:} TSR\_PC\_002
+
+\sphinxAtStartPar
+\sphinxstylestrong{Purpose}
+
+\sphinxAtStartPar
+Confirm that faulty data is not published after a fault mitigation request.
+
+\sphinxAtStartPar
+\sphinxstylestrong{Acceptance Criteria}
+
+\sphinxAtStartPar
+External publication shall be blocked within 10 ms after the communication
+inhibition request.
+
+\sphinxAtStartPar
+\sphinxstylestrong{Expected Result}
+
+\sphinxAtStartPar
+No affected frame or Ethernet message is transmitted after the mitigation
+deadline.
+
+
+\subsection{VER\_PC\_003 — Verify Reset Escalation}
+\label{\detokenize{07_safety_validation:ver-pc-003-verify-reset-escalation}}
+\sphinxAtStartPar
+\sphinxstylestrong{Method:} System test and fault injection\\
+\sphinxstylestrong{Verifies:} TSR\_PC\_003
+
+\sphinxAtStartPar
+\sphinxstylestrong{Purpose}
+
+\sphinxAtStartPar
+Confirm that an unrecoverable fault triggers reset or equivalent external
+mitigation.
+
+\sphinxAtStartPar
+\sphinxstylestrong{Acceptance Criteria}
+
+\sphinxAtStartPar
+The Safety Manager shall request reset when local containment cannot be
+guaranteed.
+
+
+\section{Validation Results}
+\label{\detokenize{07_safety_validation:validation-results}}
+
+\subsection{VER\_PC\_001 Result}
+\label{\detokenize{07_safety_validation:ver-pc-001-result}}
+\sphinxAtStartPar
+\sphinxstylestrong{Status:} Not executed\\
+\sphinxstylestrong{Evidence:} TBD\\
+\sphinxstylestrong{Finding:} TBD
+
+
+\subsection{VER\_PC\_002 Result}
+\label{\detokenize{07_safety_validation:ver-pc-002-result}}
+\sphinxAtStartPar
+\sphinxstylestrong{Status:} Not executed\\
+\sphinxstylestrong{Evidence:} TBD\\
+\sphinxstylestrong{Finding:} TBD
+
+
+\subsection{VER\_PC\_003 Result}
+\label{\detokenize{07_safety_validation:ver-pc-003-result}}
+\sphinxAtStartPar
+\sphinxstylestrong{Status:} Not executed\\
+\sphinxstylestrong{Evidence:} TBD\\
+\sphinxstylestrong{Finding:} TBD
+
+
+\section{Deviations and Open Findings}
+\label{\detokenize{07_safety_validation:deviations-and-open-findings}}
+\sphinxAtStartPar
+The following items remain open:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+final measurement of communication inhibition time,
+
+\item {} 
+\sphinxAtStartPar
+confirmation of watchdog independence,
+
+\item {} 
+\sphinxAtStartPar
+final validation of reset escalation,
+
+\item {} 
+\sphinxAtStartPar
+confirmation of multi\sphinxhyphen{}core fault containment.
+
+\end{itemize}
+
+
+\section{Validation Conclusion}
+\label{\detokenize{07_safety_validation:validation-conclusion}}
+\sphinxAtStartPar
+The Technical Safety Concept is considered suitable for implementation when:
+\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+all validation items have passed,
+
+\item {} 
+\sphinxAtStartPar
+open findings are closed or accepted,
+
+\item {} 
+\sphinxAtStartPar
+residual risks are documented,
+
+\item {} 
+\sphinxAtStartPar
+the Functional Safety Manager approves the release.
+
+\end{itemize}
+
+
+\section{Review Checklist}
+\label{\detokenize{07_safety_validation:review-checklist}}\begin{itemize}
+\item {} 
+\sphinxAtStartPar
+{[} {]} Validation criteria are measurable.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Each TSR has a verification item.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Acceptance criteria are defined.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Validation environment is representative.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Results are recorded.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Deviations and findings are documented.
+
+\item {} 
+\sphinxAtStartPar
+{[} {]} Validation conclusion is approved.
+
+\end{itemize}
 
 \sphinxstepscope
 
 
-\chapter{Traceability}
-\label{\detokenize{traceability:traceability}}\label{\detokenize{traceability::doc}}
+\chapter{Appendices}
+\label{\detokenize{08_appendices:appendices}}\label{\detokenize{08_appendices::doc}}
 
-\section{Requirement Relationships}
-\label{\detokenize{traceability:requirement-relationships}}
-\sphinxAtStartPar
-The following traceability relationships are maintained:
-\begin{itemize}
-\item {} 
-\sphinxAtStartPar
-\sphinxcode{\sphinxupquote{TSR\_PC\_001}} derives from \sphinxcode{\sphinxupquote{FSR\_PC\_001}}.
+\section{Appendix A — Traceability Matrix}
+\label{\detokenize{08_appendices:appendix-a-traceability-matrix}}
 
-\item {} 
-\sphinxAtStartPar
-\sphinxcode{\sphinxupquote{TSR\_PC\_002}} derives from \sphinxcode{\sphinxupquote{TSR\_PC\_001}}.
-
-\item {} 
-\sphinxAtStartPar
-\sphinxcode{\sphinxupquote{VER\_PC\_001}} verifies \sphinxcode{\sphinxupquote{TSR\_PC\_001}}.
-
-\item {} 
-\sphinxAtStartPar
-\sphinxcode{\sphinxupquote{VER\_PC\_002}} verifies \sphinxcode{\sphinxupquote{TSR\_PC\_002}}.
-
-\end{itemize}
-
-
-\section{Traceability Status}
-\label{\detokenize{traceability:traceability-status}}
-\sphinxAtStartPar
-All Technical Safety Requirements have:
-\begin{itemize}
-\item {} 
-\sphinxAtStartPar
-an allocated parent requirement,
-
-\item {} 
-\sphinxAtStartPar
-an assigned verification method,
-
-\item {} 
-\sphinxAtStartPar
-a corresponding verification item.
-
-\end{itemize}
+\subsection{Functional to Technical Requirements}
+\label{\detokenize{08_appendices:functional-to-technical-requirements}}
+\begin{sphinxVerbatim}[commandchars=\\\{\}]
+FSR\PYGZus{}PC\PYGZus{}001
+├── TSR\PYGZus{}PC\PYGZus{}001
+├── TSR\PYGZus{}PC\PYGZus{}002
+└── TSR\PYGZus{}PC\PYGZus{}003
+\end{sphinxVerbatim}
 
 \sphinxstepscope
 
@@ -407,7 +2149,7 @@ a corresponding verification item.
 **Version:** 0.1  
 **Status:** Draft  
 **Product:** High Performance Core System  
-**Build date:** 2026\PYGZhy{}07\PYGZhy{}15 11:39:03
+**Build date:** 2026\PYGZhy{}07\PYGZhy{}15 22:31:15
 \end{sphinxVerbatim}
 
 

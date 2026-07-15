@@ -1,0 +1,26 @@
+title Product Capability - Safe-State Transition
+
+skinparam shadowing false
+
+[*] --> Startup
+
+Startup --> Normal : Initialization complete
+Startup --> SafeState : Initialization fault
+
+Normal --> Degraded : Recoverable fault
+Normal --> SafeState : Unrecoverable fault
+Normal --> Reset : Fault not locally containable
+
+Degraded --> Normal : Recovery successful
+Degraded --> SafeState : Recovery failed
+Degraded --> Reset : Escalation required
+
+SafeState --> Reset : Restart permitted
+Reset --> Startup : Reset complete
+
+state SafeState {
+  [*] --> FailSilent
+  FailSilent : External outputs blocked
+  FailSilent : Fault status stored
+  FailSilent : Safety Manager notified
+}

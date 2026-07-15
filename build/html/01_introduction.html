@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>2. Introduction &#8212; Technical Safety Concept</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=fb139a5c" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-data-viewer/jsonview.bundle.css?v=f6ef2277" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/libs/html/datatables.min.css?v=4b4fd840" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/needstable.css?v=5e1b6797" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_core.css?v=f5b60a78" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_links.css?v=2150a916" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_style.css?v=92936fa5" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_toggle.css?v=5c6620df" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/modern.css?v=803738c0" />
+    <script src="_static/jquery.js?v=5d32c60e"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="_static/documentation_options.js?v=2709fde1"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/sphinx-data-viewer/jsonview.bundle.js?v=18cd53c5"></script>
+    <script src="_static/sphinx-data-viewer/jsonview_loader.js?v=f7ff7e7d"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables.min.js?v=8a4aee21"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables_loader.js?v=a2cae175"></script>
+    <script src="_static/sphinx-needs/libs/html/sphinx_needs_collapse.js?v=dca66431"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="3. Terminology" href="02_terminology.html" />
+    <link rel="prev" title="1. Document Control" href="00_document_control.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  <div class="document">
+    
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="index.html">Technical Safety Concept</a></h1>
+
+
+
+<p class="blurb">Product Capability Technical Safety Concept</p>
+
+
+
+
+
+
+<h3>Navigation</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="00_document_control.html">1. Document Control</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">2. Introduction</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#purpose-of-the-document">2.1. Purpose of the Document</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#scope">2.2. Scope</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#intended-audience">2.3. Intended Audience</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#document-organization">2.4. Document Organization</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#contact-and-further-information">2.5. Contact and Further Information</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#applicable-standards">2.6. Applicable Standards</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#requisite-documents">2.7. Requisite Documents</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#assumptions">2.8. Assumptions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#review-checklist">2.9. Review Checklist</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="02_terminology.html">3. Terminology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_input_requirements.html">4. Input Requirements</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_product_capability_overview.html">5. Product Capability Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_input_requirement_analysis.html">6. Input Requirement Analysis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_technical_safety_solution.html">7. Technical Safety Solution</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_safety_validation.html">8. Safety Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_appendices.html">9. Appendices</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/project_summary.html">10. Generated Project Summary</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="00_document_control.html" title="previous chapter"><span class="section-number">1. </span>Document Control</a></li>
+      <li>Next: <a href="02_terminology.html" title="next chapter"><span class="section-number">3. </span>Terminology</a></li>
+  </ul></li>
+</ul>
+</div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="introduction">
+<h1><span class="section-number">2. </span>Introduction<a class="headerlink" href="#introduction" title="Link to this heading">¶</a></h1>
+<section id="purpose-of-the-document">
+<h2><span class="section-number">2.1. </span>Purpose of the Document<a class="headerlink" href="#purpose-of-the-document" title="Link to this heading">¶</a></h2>
+<p>This Technical Safety Concept defines the technical realization of the
+Functional Safety Requirements allocated to the High Performance Core System
+Product Capability.</p>
+<p>The document describes:</p>
+<ul class="simple">
+<li><p>the Product Capability scope and boundary,</p></li>
+<li><p>the technical safety architecture,</p></li>
+<li><p>the interaction of safety-related elements,</p></li>
+<li><p>safety mechanisms,</p></li>
+<li><p>fault detection and fault mitigation,</p></li>
+<li><p>safe-state behavior,</p></li>
+<li><p>timing constraints,</p></li>
+<li><p>freedom from interference,</p></li>
+<li><p>Technical Safety Requirements,</p></li>
+<li><p>verification and validation criteria,</p></li>
+<li><p>traceability to input safety requirements.</p></li>
+</ul>
+</section>
+<section id="scope">
+<h2><span class="section-number">2.2. </span>Scope<a class="headerlink" href="#scope" title="Link to this heading">¶</a></h2>
+<p>The scope of this document includes:</p>
+<ul class="simple">
+<li><p>High Performance Execution Environment,</p></li>
+<li><p>Safety Manager,</p></li>
+<li><p>Communication Services,</p></li>
+<li><p>Diagnostic Services,</p></li>
+<li><p>Hardware Safety Services,</p></li>
+<li><p>platform-level monitoring and mitigation mechanisms,</p></li>
+<li><p>external safety-related interfaces.</p></li>
+</ul>
+<p>The following are outside the scope:</p>
+<ul class="simple">
+<li><p>vehicle-level Hazard Analysis and Risk Assessment,</p></li>
+<li><p>detailed software unit design,</p></li>
+<li><p>detailed hardware circuit implementation,</p></li>
+<li><p>manufacturing and production controls,</p></li>
+<li><p>service and decommissioning processes.</p></li>
+</ul>
+</section>
+<section id="intended-audience">
+<h2><span class="section-number">2.3. </span>Intended Audience<a class="headerlink" href="#intended-audience" title="Link to this heading">¶</a></h2>
+<p>This document is intended for:</p>
+<ul class="simple">
+<li><p>Functional Safety Managers,</p></li>
+<li><p>System Safety Engineers,</p></li>
+<li><p>System Architects,</p></li>
+<li><p>Software Architects,</p></li>
+<li><p>Hardware Architects,</p></li>
+<li><p>Integration Engineers,</p></li>
+<li><p>Verification and Validation Engineers,</p></li>
+<li><p>Confirmation Reviewers,</p></li>
+<li><p>Functional Safety Assessors.</p></li>
+</ul>
+</section>
+<section id="document-organization">
+<h2><span class="section-number">2.4. </span>Document Organization<a class="headerlink" href="#document-organization" title="Link to this heading">¶</a></h2>
+<p>The document is organized as follows:</p>
+<ul class="simple">
+<li><p><strong>Document Control</strong> defines document metadata and revision information.</p></li>
+<li><p><strong>Introduction</strong> defines purpose, scope and audience.</p></li>
+<li><p><strong>Terminology</strong> defines abbreviations, terms and conventions.</p></li>
+<li><p><strong>Input Requirements</strong> identifies source safety requirements and constraints.</p></li>
+<li><p><strong>Product Capability Overview</strong> defines the Product Capability boundary and architecture.</p></li>
+<li><p><strong>Input Requirement Analysis</strong> explains how input requirements are interpreted and allocated.</p></li>
+<li><p><strong>Technical Safety Solution</strong> defines the technical safety architecture, mechanisms and TSRs.</p></li>
+<li><p><strong>Safety Validation</strong> defines validation criteria, methods and results.</p></li>
+<li><p><strong>Appendices</strong> contain traceability, assumptions, interfaces and supporting information.</p></li>
+</ul>
+</section>
+<section id="contact-and-further-information">
+<h2><span class="section-number">2.5. </span>Contact and Further Information<a class="headerlink" href="#contact-and-further-information" title="Link to this heading">¶</a></h2>
+<p>Questions regarding this Technical Safety Concept shall be directed to:</p>
+<p><strong>Document owner:</strong> Functional Safety Team<br />
+<strong>Functional Safety Manager:</strong> TBD<br />
+<strong>System Architect:</strong> TBD<br />
+<strong>Project:</strong> High Performance Core System</p>
+</section>
+<section id="applicable-standards">
+<h2><span class="section-number">2.6. </span>Applicable Standards<a class="headerlink" href="#applicable-standards" title="Link to this heading">¶</a></h2>
+<p>This document is developed with consideration of:</p>
+<ul class="simple">
+<li><p>ISO 26262:2018,</p></li>
+<li><p>Automotive SPICE,</p></li>
+<li><p>applicable organizational development processes,</p></li>
+<li><p>applicable OEM and Tier 1 safety requirements.</p></li>
+</ul>
+</section>
+<section id="requisite-documents">
+<h2><span class="section-number">2.7. </span>Requisite Documents<a class="headerlink" href="#requisite-documents" title="Link to this heading">¶</a></h2>
+<p>The following documents provide mandatory input:</p>
+<ul class="simple">
+<li><p>Hazard Analysis and Risk Assessment,</p></li>
+<li><p>Functional Safety Concept,</p></li>
+<li><p>Safety Plan,</p></li>
+<li><p>System Requirements Specification,</p></li>
+<li><p>System Architecture Specification,</p></li>
+<li><p>Hardware Safety Requirements,</p></li>
+<li><p>Software Safety Requirements,</p></li>
+<li><p>Interface Specifications,</p></li>
+<li><p>Verification and Validation Plan.</p></li>
+</ul>
+</section>
+<section id="assumptions">
+<h2><span class="section-number">2.8. </span>Assumptions<a class="headerlink" href="#assumptions" title="Link to this heading">¶</a></h2>
+<p>This document assumes that:</p>
+<ul class="simple">
+<li><p>allocated Functional Safety Requirements are approved,</p></li>
+<li><p>safety-relevant interfaces are identified,</p></li>
+<li><p>platform safety mechanisms are available,</p></li>
+<li><p>required diagnostic coverage is achievable,</p></li>
+<li><p>the Product Capability architecture is sufficiently mature for technical safety design.</p></li>
+</ul>
+</section>
+<section id="review-checklist">
+<h2><span class="section-number">2.9. </span>Review Checklist<a class="headerlink" href="#review-checklist" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>[ ] Purpose is consistent with the project safety lifecycle.</p></li>
+<li><p>[ ] Scope clearly defines included and excluded elements.</p></li>
+<li><p>[ ] Intended audience is identified.</p></li>
+<li><p>[ ] Applicable standards and source documents are current.</p></li>
+<li><p>[ ] Assumptions are explicitly stated.</p></li>
+</ul>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+    <div class="clearer"></div>
+  </div>
+    <div class="footer">
+      &#169;2026, Automotive Engineering Lab.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.1.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="_sources/01_introduction.md.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

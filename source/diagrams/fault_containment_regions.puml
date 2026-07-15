@@ -1,0 +1,14 @@
+title Fault Containment Regions
+
+skinparam shadowing false
+
+rectangle "FCR-1\nExecution Environment" as FCR1
+rectangle "FCR-2\nCommunication Services" as FCR2
+rectangle "FCR-3\nSafety Manager" as FCR3
+rectangle "FCR-4\nHardware Safety Services" as FCR4
+rectangle "FCR-5\nDiagnostic Services" as FCR5
+
+FCR1 --> FCR3 : Fault indication
+FCR3 --> FCR2 : Communication inhibit
+FCR4 --> FCR3 : Hardware fault
+FCR5 --> FCR3 : Diagnostic request

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>8. Safety Validation &#8212; Technical Safety Concept</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=fb139a5c" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-data-viewer/jsonview.bundle.css?v=f6ef2277" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/libs/html/datatables.min.css?v=4b4fd840" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/needstable.css?v=5e1b6797" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_core.css?v=f5b60a78" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_links.css?v=2150a916" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_style.css?v=92936fa5" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_toggle.css?v=5c6620df" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/modern.css?v=803738c0" />
+    <script src="_static/jquery.js?v=5d32c60e"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="_static/documentation_options.js?v=2709fde1"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/sphinx-data-viewer/jsonview.bundle.js?v=18cd53c5"></script>
+    <script src="_static/sphinx-data-viewer/jsonview_loader.js?v=f7ff7e7d"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables.min.js?v=8a4aee21"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables_loader.js?v=a2cae175"></script>
+    <script src="_static/sphinx-needs/libs/html/sphinx_needs_collapse.js?v=dca66431"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="9. Appendices" href="08_appendices.html" />
+    <link rel="prev" title="7. Technical Safety Solution" href="06_technical_safety_solution.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  <div class="document">
+    
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="index.html">Technical Safety Concept</a></h1>
+
+
+
+<p class="blurb">Product Capability Technical Safety Concept</p>
+
+
+
+
+
+
+<h3>Navigation</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="00_document_control.html">1. Document Control</a></li>
+<li class="toctree-l1"><a class="reference internal" href="01_introduction.html">2. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_terminology.html">3. Terminology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_input_requirements.html">4. Input Requirements</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_product_capability_overview.html">5. Product Capability Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_input_requirement_analysis.html">6. Input Requirement Analysis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_technical_safety_solution.html">7. Technical Safety Solution</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">8. Safety Validation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#purpose">8.1. Purpose</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#validation-strategy">8.2. Validation Strategy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#validation-criteria">8.3. Validation Criteria</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#validation-environment">8.4. Validation Environment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#verification-items">8.5. Verification Items</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#ver-pc-001-verify-incorrect-execution-detection">8.5.1. VER_PC_001 — Verify Incorrect Execution Detection</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ver-pc-002-verify-fail-silent-communication">8.5.2. VER_PC_002 — Verify Fail-Silent Communication</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ver-pc-003-verify-reset-escalation">8.5.3. VER_PC_003 — Verify Reset Escalation</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#validation-results">8.6. Validation Results</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#ver-pc-001-result">8.6.1. VER_PC_001 Result</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ver-pc-002-result">8.6.2. VER_PC_002 Result</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ver-pc-003-result">8.6.3. VER_PC_003 Result</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#deviations-and-open-findings">8.7. Deviations and Open Findings</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#validation-conclusion">8.8. Validation Conclusion</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#review-checklist">8.9. Review Checklist</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="08_appendices.html">9. Appendices</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/project_summary.html">10. Generated Project Summary</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="06_technical_safety_solution.html" title="previous chapter"><span class="section-number">7. </span>Technical Safety Solution</a></li>
+      <li>Next: <a href="08_appendices.html" title="next chapter"><span class="section-number">9. </span>Appendices</a></li>
+  </ul></li>
+</ul>
+</div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="safety-validation">
+<h1><span class="section-number">8. </span>Safety Validation<a class="headerlink" href="#safety-validation" title="Link to this heading">¶</a></h1>
+<section id="purpose">
+<h2><span class="section-number">8.1. </span>Purpose<a class="headerlink" href="#purpose" title="Link to this heading">¶</a></h2>
+<p>This chapter defines the validation criteria, validation strategy, validation
+environment and validation results for the Technical Safety Concept.</p>
+</section>
+<section id="validation-strategy">
+<h2><span class="section-number">8.2. </span>Validation Strategy<a class="headerlink" href="#validation-strategy" title="Link to this heading">¶</a></h2>
+<p>The Technical Safety Concept shall be validated using a combination of:</p>
+<ul class="simple">
+<li><p>review,</p></li>
+<li><p>requirements analysis,</p></li>
+<li><p>architecture analysis,</p></li>
+<li><p>timing analysis,</p></li>
+<li><p>integration testing,</p></li>
+<li><p>system testing,</p></li>
+<li><p>fault injection,</p></li>
+<li><p>traceability analysis.</p></li>
+</ul>
+</section>
+<section id="validation-criteria">
+<h2><span class="section-number">8.3. </span>Validation Criteria<a class="headerlink" href="#validation-criteria" title="Link to this heading">¶</a></h2>
+<p>The TSC is considered valid when:</p>
+<ul class="simple">
+<li><p>all allocated Functional Safety Requirements are covered,</p></li>
+<li><p>every Technical Safety Requirement has an identified parent,</p></li>
+<li><p>every Technical Safety Requirement has an allocation,</p></li>
+<li><p>safety mechanisms are defined,</p></li>
+<li><p>timing constraints satisfy the allocated FTTI,</p></li>
+<li><p>safe-state behavior is deterministic,</p></li>
+<li><p>verification methods are assigned,</p></li>
+<li><p>no unresolved critical safety findings remain.</p></li>
+</ul>
+</section>
+<section id="validation-environment">
+<h2><span class="section-number">8.4. </span>Validation Environment<a class="headerlink" href="#validation-environment" title="Link to this heading">¶</a></h2>
+<p>The validation environment includes:</p>
+<ul class="simple">
+<li><p>representative hardware platform,</p></li>
+<li><p>production-intent operating system,</p></li>
+<li><p>production-intent communication stack,</p></li>
+<li><p>application supervision framework,</p></li>
+<li><p>Safety Manager,</p></li>
+<li><p>diagnostic interface,</p></li>
+<li><p>fault injection capability,</p></li>
+<li><p>CAN or Ethernet monitoring tools.</p></li>
+</ul>
+</section>
+<section id="verification-items">
+<h2><span class="section-number">8.5. </span>Verification Items<a class="headerlink" href="#verification-items" title="Link to this heading">¶</a></h2>
+<section id="ver-pc-001-verify-incorrect-execution-detection">
+<h3><span class="section-number">8.5.1. </span>VER_PC_001 — Verify Incorrect Execution Detection<a class="headerlink" href="#ver-pc-001-verify-incorrect-execution-detection" title="Link to this heading">¶</a></h3>
+<p><strong>Method:</strong> Analysis and fault injection<br />
+<strong>Verifies:</strong> TSR_PC_001</p>
+<p><strong>Purpose</strong></p>
+<p>Confirm that incorrect application execution is detected and mitigated within
+160 ms.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<p>The total measured detection and mitigation time shall not exceed 160 ms.</p>
+<p><strong>Test Conditions</strong></p>
+<ul class="simple">
+<li><p>corrupted application state,</p></li>
+<li><p>missed heartbeat,</p></li>
+<li><p>execution delay,</p></li>
+<li><p>memory protection violation,</p></li>
+<li><p>injected hardware error.</p></li>
+</ul>
+<p><strong>Expected Result</strong></p>
+<p>The faulty application is isolated and communication is inhibited.</p>
+</section>
+<section id="ver-pc-002-verify-fail-silent-communication">
+<h3><span class="section-number">8.5.2. </span>VER_PC_002 — Verify Fail-Silent Communication<a class="headerlink" href="#ver-pc-002-verify-fail-silent-communication" title="Link to this heading">¶</a></h3>
+<p><strong>Method:</strong> Integration test and fault injection<br />
+<strong>Verifies:</strong> TSR_PC_002</p>
+<p><strong>Purpose</strong></p>
+<p>Confirm that faulty data is not published after a fault mitigation request.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<p>External publication shall be blocked within 10 ms after the communication
+inhibition request.</p>
+<p><strong>Expected Result</strong></p>
+<p>No affected frame or Ethernet message is transmitted after the mitigation
+deadline.</p>
+</section>
+<section id="ver-pc-003-verify-reset-escalation">
+<h3><span class="section-number">8.5.3. </span>VER_PC_003 — Verify Reset Escalation<a class="headerlink" href="#ver-pc-003-verify-reset-escalation" title="Link to this heading">¶</a></h3>
+<p><strong>Method:</strong> System test and fault injection<br />
+<strong>Verifies:</strong> TSR_PC_003</p>
+<p><strong>Purpose</strong></p>
+<p>Confirm that an unrecoverable fault triggers reset or equivalent external
+mitigation.</p>
+<p><strong>Acceptance Criteria</strong></p>
+<p>The Safety Manager shall request reset when local containment cannot be
+guaranteed.</p>
+</section>
+</section>
+<section id="validation-results">
+<h2><span class="section-number">8.6. </span>Validation Results<a class="headerlink" href="#validation-results" title="Link to this heading">¶</a></h2>
+<section id="ver-pc-001-result">
+<h3><span class="section-number">8.6.1. </span>VER_PC_001 Result<a class="headerlink" href="#ver-pc-001-result" title="Link to this heading">¶</a></h3>
+<p><strong>Status:</strong> Not executed<br />
+<strong>Evidence:</strong> TBD<br />
+<strong>Finding:</strong> TBD</p>
+</section>
+<section id="ver-pc-002-result">
+<h3><span class="section-number">8.6.2. </span>VER_PC_002 Result<a class="headerlink" href="#ver-pc-002-result" title="Link to this heading">¶</a></h3>
+<p><strong>Status:</strong> Not executed<br />
+<strong>Evidence:</strong> TBD<br />
+<strong>Finding:</strong> TBD</p>
+</section>
+<section id="ver-pc-003-result">
+<h3><span class="section-number">8.6.3. </span>VER_PC_003 Result<a class="headerlink" href="#ver-pc-003-result" title="Link to this heading">¶</a></h3>
+<p><strong>Status:</strong> Not executed<br />
+<strong>Evidence:</strong> TBD<br />
+<strong>Finding:</strong> TBD</p>
+</section>
+</section>
+<section id="deviations-and-open-findings">
+<h2><span class="section-number">8.7. </span>Deviations and Open Findings<a class="headerlink" href="#deviations-and-open-findings" title="Link to this heading">¶</a></h2>
+<p>The following items remain open:</p>
+<ul class="simple">
+<li><p>final measurement of communication inhibition time,</p></li>
+<li><p>confirmation of watchdog independence,</p></li>
+<li><p>final validation of reset escalation,</p></li>
+<li><p>confirmation of multi-core fault containment.</p></li>
+</ul>
+</section>
+<section id="validation-conclusion">
+<h2><span class="section-number">8.8. </span>Validation Conclusion<a class="headerlink" href="#validation-conclusion" title="Link to this heading">¶</a></h2>
+<p>The Technical Safety Concept is considered suitable for implementation when:</p>
+<ul class="simple">
+<li><p>all validation items have passed,</p></li>
+<li><p>open findings are closed or accepted,</p></li>
+<li><p>residual risks are documented,</p></li>
+<li><p>the Functional Safety Manager approves the release.</p></li>
+</ul>
+</section>
+<section id="review-checklist">
+<h2><span class="section-number">8.9. </span>Review Checklist<a class="headerlink" href="#review-checklist" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>[ ] Validation criteria are measurable.</p></li>
+<li><p>[ ] Each TSR has a verification item.</p></li>
+<li><p>[ ] Acceptance criteria are defined.</p></li>
+<li><p>[ ] Validation environment is representative.</p></li>
+<li><p>[ ] Results are recorded.</p></li>
+<li><p>[ ] Deviations and findings are documented.</p></li>
+<li><p>[ ] Validation conclusion is approved.</p></li>
+</ul>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+    <div class="clearer"></div>
+  </div>
+    <div class="footer">
+      &#169;2026, Automotive Engineering Lab.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.1.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="_sources/07_safety_validation.md.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

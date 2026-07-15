@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>6. Input Requirement Analysis &#8212; Technical Safety Concept</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=fb139a5c" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-data-viewer/jsonview.bundle.css?v=f6ef2277" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/libs/html/datatables.min.css?v=4b4fd840" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/needstable.css?v=5e1b6797" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_core.css?v=f5b60a78" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_links.css?v=2150a916" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_style.css?v=92936fa5" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_toggle.css?v=5c6620df" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/modern.css?v=803738c0" />
+    <script src="_static/jquery.js?v=5d32c60e"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="_static/documentation_options.js?v=2709fde1"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/sphinx-data-viewer/jsonview.bundle.js?v=18cd53c5"></script>
+    <script src="_static/sphinx-data-viewer/jsonview_loader.js?v=f7ff7e7d"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables.min.js?v=8a4aee21"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables_loader.js?v=a2cae175"></script>
+    <script src="_static/sphinx-needs/libs/html/sphinx_needs_collapse.js?v=dca66431"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="7. Technical Safety Solution" href="06_technical_safety_solution.html" />
+    <link rel="prev" title="5. Product Capability Overview" href="04_product_capability_overview.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  <div class="document">
+    
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="index.html">Technical Safety Concept</a></h1>
+
+
+
+<p class="blurb">Product Capability Technical Safety Concept</p>
+
+
+
+
+
+
+<h3>Navigation</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="00_document_control.html">1. Document Control</a></li>
+<li class="toctree-l1"><a class="reference internal" href="01_introduction.html">2. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_terminology.html">3. Terminology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_input_requirements.html">4. Input Requirements</a></li>
+<li class="toctree-l1"><a class="reference internal" href="04_product_capability_overview.html">5. Product Capability Overview</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">6. Input Requirement Analysis</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#purpose">6.1. Purpose</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#requirement-interpretation">6.2. Requirement Interpretation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#requirement-allocation">6.3. Requirement Allocation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#derived-technical-safety-needs">6.4. Derived Technical Safety Needs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#timing-analysis">6.5. Timing Analysis</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="06_technical_safety_solution.html">7. Technical Safety Solution</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_safety_validation.html">8. Safety Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_appendices.html">9. Appendices</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/project_summary.html">10. Generated Project Summary</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="04_product_capability_overview.html" title="previous chapter"><span class="section-number">5. </span>Product Capability Overview</a></li>
+      <li>Next: <a href="06_technical_safety_solution.html" title="next chapter"><span class="section-number">7. </span>Technical Safety Solution</a></li>
+  </ul></li>
+</ul>
+</div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="input-requirement-analysis">
+<h1><span class="section-number">6. </span>Input Requirement Analysis<a class="headerlink" href="#input-requirement-analysis" title="Link to this heading">¶</a></h1>
+<section id="purpose">
+<h2><span class="section-number">6.1. </span>Purpose<a class="headerlink" href="#purpose" title="Link to this heading">¶</a></h2>
+<p>This chapter analyses the input safety requirements and explains how they are
+interpreted, decomposed and allocated to the Product Capability elements.</p>
+</section>
+<section id="requirement-interpretation">
+<h2><span class="section-number">6.2. </span>Requirement Interpretation<a class="headerlink" href="#requirement-interpretation" title="Link to this heading">¶</a></h2>
+<p>FSR_PC_001 requires prevention of faulty data publication.</p>
+<p>This requirement covers at least two classes of fault:</p>
+<ol class="arabic simple">
+<li><p>lack of application execution,</p></li>
+<li><p>incorrect application execution.</p></li>
+</ol>
+<p>Incorrect execution includes cases where the application remains active but
+produces an incorrect result.</p>
+<p>The Product Capability shall therefore provide:</p>
+<ul class="simple">
+<li><p>execution supervision,</p></li>
+<li><p>control-flow or heartbeat supervision,</p></li>
+<li><p>memory protection,</p></li>
+<li><p>hardware error reporting,</p></li>
+<li><p>output data invalidation,</p></li>
+<li><p>communication isolation,</p></li>
+<li><p>deterministic fault mitigation.</p></li>
+</ul>
+</section>
+<section id="requirement-allocation">
+<h2><span class="section-number">6.3. </span>Requirement Allocation<a class="headerlink" href="#requirement-allocation" title="Link to this heading">¶</a></h2>
+<p>FSR_PC_001 is allocated as follows:</p>
+<p><strong>High Performance Execution Environment</strong></p>
+<ul class="simple">
+<li><p>supervise application execution,</p></li>
+<li><p>detect missing or incorrect execution,</p></li>
+<li><p>isolate faulty applications.</p></li>
+</ul>
+<p><strong>Safety Manager</strong></p>
+<ul class="simple">
+<li><p>collect fault indications,</p></li>
+<li><p>coordinate mitigation,</p></li>
+<li><p>request reset or safe-state transition.</p></li>
+</ul>
+<p><strong>Communication Services</strong></p>
+<ul class="simple">
+<li><p>prevent faulty data publication,</p></li>
+<li><p>invalidate queued data,</p></li>
+<li><p>inhibit affected external interfaces.</p></li>
+</ul>
+<p><strong>Hardware Safety Services</strong></p>
+<ul class="simple">
+<li><p>report hardware errors,</p></li>
+<li><p>provide ECC, watchdog and error signaling.</p></li>
+</ul>
+</section>
+<section id="derived-technical-safety-needs">
+<h2><span class="section-number">6.4. </span>Derived Technical Safety Needs<a class="headerlink" href="#derived-technical-safety-needs" title="Link to this heading">¶</a></h2>
+<p>The following technical safety needs are derived:</p>
+<ul class="simple">
+<li><p>detection of incorrect software execution,</p></li>
+<li><p>detection of missing software execution,</p></li>
+<li><p>prevention of external publication,</p></li>
+<li><p>deterministic fault reaction,</p></li>
+<li><p>reporting of faults,</p></li>
+<li><p>reset escalation,</p></li>
+<li><p>protection against fault propagation.</p></li>
+</ul>
+</section>
+<section id="timing-analysis">
+<h2><span class="section-number">6.5. </span>Timing Analysis<a class="headerlink" href="#timing-analysis" title="Link to this heading">¶</a></h2>
+<p>The allocated FTTI is 160 ms for faults resulting in incorrect software
+execution.</p>
+<p>The timing chain is decomposed into:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Fault occurrence
+  +
+Fault detection time
+  +
+Fault communication time
+  +
+Fault decision time
+  +
+Mitigation time
+  ≤
+160 ms
+</pre></div>
+</div>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+    <div class="clearer"></div>
+  </div>
+    <div class="footer">
+      &#169;2026, Automotive Engineering Lab.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.1.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="_sources/05_input_requirement_analysis.md.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

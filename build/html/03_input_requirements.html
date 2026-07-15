@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>4. Input Requirements &#8212; Technical Safety Concept</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=fb139a5c" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-data-viewer/jsonview.bundle.css?v=f6ef2277" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/libs/html/datatables.min.css?v=4b4fd840" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/needstable.css?v=5e1b6797" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_core.css?v=f5b60a78" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_links.css?v=2150a916" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_style.css?v=92936fa5" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_toggle.css?v=5c6620df" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/modern.css?v=803738c0" />
+    <script src="_static/jquery.js?v=5d32c60e"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="_static/documentation_options.js?v=2709fde1"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/sphinx-data-viewer/jsonview.bundle.js?v=18cd53c5"></script>
+    <script src="_static/sphinx-data-viewer/jsonview_loader.js?v=f7ff7e7d"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables.min.js?v=8a4aee21"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables_loader.js?v=a2cae175"></script>
+    <script src="_static/sphinx-needs/libs/html/sphinx_needs_collapse.js?v=dca66431"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="5. Product Capability Overview" href="04_product_capability_overview.html" />
+    <link rel="prev" title="3. Terminology" href="02_terminology.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  <div class="document">
+    
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="index.html">Technical Safety Concept</a></h1>
+
+
+
+<p class="blurb">Product Capability Technical Safety Concept</p>
+
+
+
+
+
+
+<h3>Navigation</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="00_document_control.html">1. Document Control</a></li>
+<li class="toctree-l1"><a class="reference internal" href="01_introduction.html">2. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_terminology.html">3. Terminology</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">4. Input Requirements</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#purpose">4.1. Purpose</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#functional-safety-requirements">4.2. Functional Safety Requirements</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#fsr-pc-001-prevent-publication-of-faulty-data">4.2.1. FSR_PC_001 — Prevent Publication of Faulty Data</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#external-safety-requirements">4.3. External Safety Requirements</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#ext-pc-001-external-watchdog-availability">4.3.1. EXT_PC_001 — External Watchdog Availability</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ext-pc-002-hardware-error-reporting">4.3.2. EXT_PC_002 — Hardware Error Reporting</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#ext-pc-003-safe-communication-support">4.3.3. EXT_PC_003 — Safe Communication Support</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#design-constraints">4.4. Design Constraints</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#assumptions-and-dependencies">4.5. Assumptions and Dependencies</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#asm-pc-001-mpu-availability">4.5.1. ASM_PC_001 — MPU Availability</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#asm-pc-002-ecc-availability">4.5.2. ASM_PC_002 — ECC Availability</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#asm-pc-003-watchdog-independence">4.5.3. ASM_PC_003 — Watchdog Independence</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#asm-pc-004-communication-isolation">4.5.4. ASM_PC_004 — Communication Isolation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#asm-pc-005-safety-manager-priority">4.5.5. ASM_PC_005 — Safety Manager Priority</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#input-requirement-summary">4.6. Input Requirement Summary</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#review-checklist">4.7. Review Checklist</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="04_product_capability_overview.html">5. Product Capability Overview</a></li>
+<li class="toctree-l1"><a class="reference internal" href="05_input_requirement_analysis.html">6. Input Requirement Analysis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_technical_safety_solution.html">7. Technical Safety Solution</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_safety_validation.html">8. Safety Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_appendices.html">9. Appendices</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/project_summary.html">10. Generated Project Summary</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="02_terminology.html" title="previous chapter"><span class="section-number">3. </span>Terminology</a></li>
+      <li>Next: <a href="04_product_capability_overview.html" title="next chapter"><span class="section-number">5. </span>Product Capability Overview</a></li>
+  </ul></li>
+</ul>
+</div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="input-requirements">
+<h1><span class="section-number">4. </span>Input Requirements<a class="headerlink" href="#input-requirements" title="Link to this heading">¶</a></h1>
+<section id="purpose">
+<h2><span class="section-number">4.1. </span>Purpose<a class="headerlink" href="#purpose" title="Link to this heading">¶</a></h2>
+<p>This chapter identifies the safety-related inputs used to develop the
+Technical Safety Concept.</p>
+<p>It establishes the baseline for deriving the Technical Safety Requirements
+and the technical safety solution.</p>
+</section>
+<section id="functional-safety-requirements">
+<h2><span class="section-number">4.2. </span>Functional Safety Requirements<a class="headerlink" href="#functional-safety-requirements" title="Link to this heading">¶</a></h2>
+<section id="fsr-pc-001-prevent-publication-of-faulty-data">
+<h3><span class="section-number">4.2.1. </span>FSR_PC_001 — Prevent Publication of Faulty Data<a class="headerlink" href="#fsr-pc-001-prevent-publication-of-faulty-data" title="Link to this heading">¶</a></h3>
+<p><strong>ASIL:</strong> ASIL B<br />
+<strong>Status:</strong> Approved<br />
+<strong>Source:</strong> Functional Safety Concept</p>
+<p><strong>Purpose</strong></p>
+<p>Prevent incorrect application execution from causing corrupted or invalid
+safety-related data to propagate to external vehicle interfaces.</p>
+<p><strong>Requirement</strong></p>
+<p>The Product Capability shall ensure that faulty software execution does not
+result in the publication of incorrect safety-related data.</p>
+<p><strong>Allocated to</strong></p>
+<ul class="simple">
+<li><p>High Performance Execution Environment,</p></li>
+<li><p>Safety Manager,</p></li>
+<li><p>Communication Services.</p></li>
+</ul>
+</section>
+</section>
+<section id="external-safety-requirements">
+<h2><span class="section-number">4.3. </span>External Safety Requirements<a class="headerlink" href="#external-safety-requirements" title="Link to this heading">¶</a></h2>
+<section id="ext-pc-001-external-watchdog-availability">
+<h3><span class="section-number">4.3.1. </span>EXT_PC_001 — External Watchdog Availability<a class="headerlink" href="#ext-pc-001-external-watchdog-availability" title="Link to this heading">¶</a></h3>
+<p>The platform shall provide an independent watchdog capable of triggering
+processor reset or external communication isolation.</p>
+</section>
+<section id="ext-pc-002-hardware-error-reporting">
+<h3><span class="section-number">4.3.2. </span>EXT_PC_002 — Hardware Error Reporting<a class="headerlink" href="#ext-pc-002-hardware-error-reporting" title="Link to this heading">¶</a></h3>
+<p>The hardware platform shall report safety-related hardware errors to the
+Safety Manager.</p>
+</section>
+<section id="ext-pc-003-safe-communication-support">
+<h3><span class="section-number">4.3.3. </span>EXT_PC_003 — Safe Communication Support<a class="headerlink" href="#ext-pc-003-safe-communication-support" title="Link to this heading">¶</a></h3>
+<p>The communication platform shall support safety-related data protection,
+including sequence monitoring, data integrity protection and timeout
+monitoring where required.</p>
+</section>
+</section>
+<section id="design-constraints">
+<h2><span class="section-number">4.4. </span>Design Constraints<a class="headerlink" href="#design-constraints" title="Link to this heading">¶</a></h2>
+<p>The following design constraints apply:</p>
+<ul class="simple">
+<li><p>HPA and HPB use the existing hardware platform.</p></li>
+<li><p>Safety-related applications execute within the platform execution environment.</p></li>
+<li><p>External communication is provided through the shared communication stack.</p></li>
+<li><p>The platform operating system provides process and memory separation.</p></li>
+<li><p>Hardware reset behavior is controlled by the Safety Manager.</p></li>
+<li><p>The Product Capability shall support fail-silent reaction.</p></li>
+<li><p>The minimum available supervision period is 100 ms.</p></li>
+<li><p>External interface isolation shall be deterministic.</p></li>
+</ul>
+</section>
+<section id="assumptions-and-dependencies">
+<h2><span class="section-number">4.5. </span>Assumptions and Dependencies<a class="headerlink" href="#assumptions-and-dependencies" title="Link to this heading">¶</a></h2>
+<section id="asm-pc-001-mpu-availability">
+<h3><span class="section-number">4.5.1. </span>ASM_PC_001 — MPU Availability<a class="headerlink" href="#asm-pc-001-mpu-availability" title="Link to this heading">¶</a></h3>
+<p>The operating system provides a correctly configured Memory Protection Unit.</p>
+</section>
+<section id="asm-pc-002-ecc-availability">
+<h3><span class="section-number">4.5.2. </span>ASM_PC_002 — ECC Availability<a class="headerlink" href="#asm-pc-002-ecc-availability" title="Link to this heading">¶</a></h3>
+<p>Safety-related memories use ECC or equivalent diagnostic mechanisms.</p>
+</section>
+<section id="asm-pc-003-watchdog-independence">
+<h3><span class="section-number">4.5.3. </span>ASM_PC_003 — Watchdog Independence<a class="headerlink" href="#asm-pc-003-watchdog-independence" title="Link to this heading">¶</a></h3>
+<p>The watchdog is sufficiently independent from the supervised execution path.</p>
+</section>
+<section id="asm-pc-004-communication-isolation">
+<h3><span class="section-number">4.5.4. </span>ASM_PC_004 — Communication Isolation<a class="headerlink" href="#asm-pc-004-communication-isolation" title="Link to this heading">¶</a></h3>
+<p>The Communication Services can block publication of data from a faulty
+application.</p>
+</section>
+<section id="asm-pc-005-safety-manager-priority">
+<h3><span class="section-number">4.5.5. </span>ASM_PC_005 — Safety Manager Priority<a class="headerlink" href="#asm-pc-005-safety-manager-priority" title="Link to this heading">¶</a></h3>
+<p>The Safety Manager executes with sufficient priority to perform fault handling
+within the allocated FTTI.</p>
+</section>
+</section>
+<section id="input-requirement-summary">
+<h2><span class="section-number">4.6. </span>Input Requirement Summary<a class="headerlink" href="#input-requirement-summary" title="Link to this heading">¶</a></h2>
+<p>The Technical Safety Concept is based on:</p>
+<ul class="simple">
+<li><p>1 Functional Safety Requirement,</p></li>
+<li><p>3 external safety requirements,</p></li>
+<li><p>6 design constraints,</p></li>
+<li><p>5 assumptions.</p></li>
+</ul>
+</section>
+<section id="review-checklist">
+<h2><span class="section-number">4.7. </span>Review Checklist<a class="headerlink" href="#review-checklist" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>[ ] All allocated Functional Safety Requirements are included.</p></li>
+<li><p>[ ] External safety requirements are identified.</p></li>
+<li><p>[ ] Design constraints are complete.</p></li>
+<li><p>[ ] Assumptions are justified and traceable.</p></li>
+<li><p>[ ] Requirement sources and baselines are identified.</p></li>
+</ul>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+    <div class="clearer"></div>
+  </div>
+    <div class="footer">
+      &#169;2026, Automotive Engineering Lab.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.1.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="_sources/03_input_requirements.md.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

@@ -1,0 +1,27 @@
+title Product Capability - Logical Decomposition
+
+skinparam shadowing false
+skinparam componentStyle rectangle
+
+package "Product Capability" {
+
+  component "High Performance\nExecution Environment" as HPEE
+  component "Safety Manager" as SM
+  component "Communication\nServices" as COM
+  component "Diagnostic\nServices" as DIA
+  component "Hardware Safety\nServices" as HSS
+
+}
+
+HPEE --> COM : Application data
+SM --> HPEE : Supervision / mitigation
+HPEE --> SM : Heartbeat / status
+
+HSS --> SM : Hardware faults
+SM --> HSS : Reset request
+
+DIA --> SM : Diagnostic control
+SM --> DIA : Fault status
+
+COM --> SM : Communication status
+SM --> COM : Inhibit / release

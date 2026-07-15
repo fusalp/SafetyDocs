@@ -1,0 +1,37 @@
+functional_safety_requirements:
+  - id: FSR_PC_001
+    title: Prevent publication of faulty data
+    status: approved
+    asil: ASIL B
+    text: >
+      Faulty software execution shall not result in the publication
+      of incorrect safety-related data.
+
+technical_safety_requirements:
+  - id: TSR_PC_001
+    title: Detect incorrect software execution
+    status: approved
+    asil: ASIL B
+    allocation: High Performance Execution Environment
+    ftti: 160 ms
+    derives_from:
+      - FSR_PC_001
+    verification_method:
+      - Analysis
+      - Fault injection
+    text: >
+      The execution environment shall detect incorrect software
+      execution and initiate mitigation within 160 ms.
+
+  - id: TSR_PC_002
+    title: Prevent faulty communication
+    status: approved
+    asil: ASIL B
+    allocation: Communication Services
+    derives_from:
+      - TSR_PC_001
+    verification_method:
+      - Integration test
+    text: >
+      The Product Capability shall prevent potentially faulty data
+      from being published over an external safety-related interface.

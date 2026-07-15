@@ -1,0 +1,19 @@
+verification_items:
+  - id: VER_PC_001
+    title: Verify incorrect software execution detection
+    status: approved
+    method: Analysis
+    verifies:
+      - TSR_PC_001
+    acceptance_criteria: >
+      The measured detection and mitigation time shall not exceed 160 ms.
+
+  - id: VER_PC_002
+    title: Verify fail-silent communication
+    status: approved
+    method: Integration test
+    verifies:
+      - TSR_PC_002
+    acceptance_criteria: >
+      External communication originating from the faulty application
+      shall be blocked after fault detection.

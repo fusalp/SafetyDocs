@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html lang="en" data-content_root="./">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>5. Product Capability Overview &#8212; Technical Safety Concept</title>
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/basic.css?v=b08954a9" />
+    <link rel="stylesheet" type="text/css" href="_static/alabaster.css?v=fb139a5c" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-data-viewer/jsonview.bundle.css?v=f6ef2277" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/libs/html/datatables.min.css?v=4b4fd840" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/needstable.css?v=5e1b6797" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_core.css?v=f5b60a78" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_links.css?v=2150a916" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_style.css?v=92936fa5" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/common_css/need_toggle.css?v=5c6620df" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-needs/modern.css?v=803738c0" />
+    <script src="_static/jquery.js?v=5d32c60e"></script>
+    <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+    <script src="_static/documentation_options.js?v=2709fde1"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/sphinx-data-viewer/jsonview.bundle.js?v=18cd53c5"></script>
+    <script src="_static/sphinx-data-viewer/jsonview_loader.js?v=f7ff7e7d"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables.min.js?v=8a4aee21"></script>
+    <script src="_static/sphinx-needs/libs/html/datatables_loader.js?v=a2cae175"></script>
+    <script src="_static/sphinx-needs/libs/html/sphinx_needs_collapse.js?v=dca66431"></script>
+    <link rel="index" title="Index" href="genindex.html" />
+    <link rel="search" title="Search" href="search.html" />
+    <link rel="next" title="6. Input Requirement Analysis" href="05_input_requirement_analysis.html" />
+    <link rel="prev" title="4. Input Requirements" href="03_input_requirements.html" />
+   
+  <link rel="stylesheet" href="_static/custom.css" type="text/css" />
+  
+
+  
+  
+
+  </head><body>
+  <div class="document">
+    
+      <div class="sphinxsidebar" role="navigation" aria-label="Main">
+        <div class="sphinxsidebarwrapper">
+<h1 class="logo"><a href="index.html">Technical Safety Concept</a></h1>
+
+
+
+<p class="blurb">Product Capability Technical Safety Concept</p>
+
+
+
+
+
+
+<h3>Navigation</h3>
+<p class="caption" role="heading"><span class="caption-text">Contents</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="00_document_control.html">1. Document Control</a></li>
+<li class="toctree-l1"><a class="reference internal" href="01_introduction.html">2. Introduction</a></li>
+<li class="toctree-l1"><a class="reference internal" href="02_terminology.html">3. Terminology</a></li>
+<li class="toctree-l1"><a class="reference internal" href="03_input_requirements.html">4. Input Requirements</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">5. Product Capability Overview</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#purpose">5.1. Purpose</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#product-capability-description">5.2. Product Capability Description</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#product-boundary">5.3. Product Boundary</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#included-elements">5.3.1. Included Elements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#excluded-elements">5.3.2. Excluded Elements</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#system-context">5.4. System Context</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#product-decomposition">5.5. Product Decomposition</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#external-interfaces">5.6. External Interfaces</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#vehicle-communication-interface">5.6.1. Vehicle Communication Interface</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#diagnostic-interface">5.6.2. Diagnostic Interface</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#hardware-fault-interface">5.6.3. Hardware Fault Interface</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#watchdog-interface">5.6.4. Watchdog Interface</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#operational-modes">5.7. Operational Modes</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#startup">5.7.1. Startup</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#normal-operation">5.7.2. Normal Operation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#degraded-operation">5.7.3. Degraded Operation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#safe-state">5.7.4. Safe State</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#reset-and-recovery">5.7.5. Reset and Recovery</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="#safe-state-and-degraded-states">5.8. Safe State and Degraded States</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#fault-containment-regions">5.9. Fault Containment Regions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#architectural-assumptions">5.10. Architectural Assumptions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#review-checklist">5.11. Review Checklist</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="05_input_requirement_analysis.html">6. Input Requirement Analysis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="06_technical_safety_solution.html">7. Technical Safety Solution</a></li>
+<li class="toctree-l1"><a class="reference internal" href="07_safety_validation.html">8. Safety Validation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="08_appendices.html">9. Appendices</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/project_summary.html">10. Generated Project Summary</a></li>
+</ul>
+
+<div class="relations">
+<h3>Related Topics</h3>
+<ul>
+  <li><a href="index.html">Documentation overview</a><ul>
+      <li>Previous: <a href="03_input_requirements.html" title="previous chapter"><span class="section-number">4. </span>Input Requirements</a></li>
+      <li>Next: <a href="05_input_requirement_analysis.html" title="next chapter"><span class="section-number">6. </span>Input Requirement Analysis</a></li>
+  </ul></li>
+</ul>
+</div>
+<search id="searchbox" style="display: none" role="search">
+  <h3 id="searchlabel">Quick search</h3>
+    <div class="searchformwrapper">
+    <form class="search" action="search.html" method="get">
+      <input type="text" name="q" aria-labelledby="searchlabel" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"/>
+      <input type="submit" value="Go" />
+    </form>
+    </div>
+</search>
+<script>document.getElementById('searchbox').style.display = "block"</script>
+        </div>
+      </div>
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          
+
+          <div class="body" role="main">
+            
+  <section id="product-capability-overview">
+<h1><span class="section-number">5. </span>Product Capability Overview<a class="headerlink" href="#product-capability-overview" title="Link to this heading">¶</a></h1>
+<section id="purpose">
+<h2><span class="section-number">5.1. </span>Purpose<a class="headerlink" href="#purpose" title="Link to this heading">¶</a></h2>
+<p>This chapter describes the Product Capability that is the subject of this
+Technical Safety Concept.</p>
+<p>It defines the boundary, decomposition, external interfaces, operational modes,
+safe states and fault-containment regions.</p>
+</section>
+<section id="product-capability-description">
+<h2><span class="section-number">5.2. </span>Product Capability Description<a class="headerlink" href="#product-capability-description" title="Link to this heading">¶</a></h2>
+<p>The High Performance Core System Product Capability provides a controlled
+execution environment for safety-related software applications.</p>
+<p>The Product Capability is responsible for:</p>
+<ul class="simple">
+<li><p>execution of safety-related applications,</p></li>
+<li><p>supervision of application execution,</p></li>
+<li><p>detection of hardware and software faults,</p></li>
+<li><p>mitigation of detected faults,</p></li>
+<li><p>prevention of faulty external communication,</p></li>
+<li><p>diagnostic reporting,</p></li>
+<li><p>transition to safe or degraded states.</p></li>
+</ul>
+</section>
+<section id="product-boundary">
+<h2><span class="section-number">5.3. </span>Product Boundary<a class="headerlink" href="#product-boundary" title="Link to this heading">¶</a></h2>
+<section id="included-elements">
+<h3><span class="section-number">5.3.1. </span>Included Elements<a class="headerlink" href="#included-elements" title="Link to this heading">¶</a></h3>
+<p>The Product Capability includes:</p>
+<ul class="simple">
+<li><p>High Performance Execution Environment,</p></li>
+<li><p>Safety Manager,</p></li>
+<li><p>Communication Services,</p></li>
+<li><p>Diagnostic Services,</p></li>
+<li><p>Hardware Safety Services,</p></li>
+<li><p>software supervision services,</p></li>
+<li><p>fault-handling services,</p></li>
+<li><p>communication isolation mechanisms.</p></li>
+</ul>
+</section>
+<section id="excluded-elements">
+<h3><span class="section-number">5.3.2. </span>Excluded Elements<a class="headerlink" href="#excluded-elements" title="Link to this heading">¶</a></h3>
+<p>The following elements are outside the Product Capability boundary:</p>
+<ul class="simple">
+<li><p>vehicle-level functions,</p></li>
+<li><p>vehicle sensors and actuators,</p></li>
+<li><p>vehicle power supply,</p></li>
+<li><p>external ECUs,</p></li>
+<li><p>backend services,</p></li>
+<li><p>vehicle-level fallback strategy.</p></li>
+</ul>
+</section>
+</section>
+<section id="system-context">
+<h2><span class="section-number">5.4. </span>System Context<a class="headerlink" href="#system-context" title="Link to this heading">¶</a></h2>
+<p class="plantuml">
+<img src="_images/plantuml-45072b2c58cf678288f4f469b8e32b2f2ccc67f4.png" alt="&#64;startuml
+!include product_context.puml
+&#64;enduml"/>
+</p>
+</section>
+<section id="product-decomposition">
+<h2><span class="section-number">5.5. </span>Product Decomposition<a class="headerlink" href="#product-decomposition" title="Link to this heading">¶</a></h2>
+<p class="plantuml">
+<img src="_images/plantuml-d89f1348d2a21afdfa1f9dfe0f95edca360698c4.png" alt="&#64;startuml
+!include product_decomposition.puml
+&#64;enduml"/>
+</p>
+</section>
+<section id="external-interfaces">
+<h2><span class="section-number">5.6. </span>External Interfaces<a class="headerlink" href="#external-interfaces" title="Link to this heading">¶</a></h2>
+<section id="vehicle-communication-interface">
+<h3><span class="section-number">5.6.1. </span>Vehicle Communication Interface<a class="headerlink" href="#vehicle-communication-interface" title="Link to this heading">¶</a></h3>
+<p><strong>Direction:</strong> Input and output<br />
+<strong>Technology:</strong> CAN, CAN FD or Ethernet<br />
+<strong>Safety relevance:</strong> Yes</p>
+<p>The interface carries safety-related application data and supervision
+information.</p>
+</section>
+<section id="diagnostic-interface">
+<h3><span class="section-number">5.6.2. </span>Diagnostic Interface<a class="headerlink" href="#diagnostic-interface" title="Link to this heading">¶</a></h3>
+<p><strong>Direction:</strong> Input and output<br />
+<strong>Technology:</strong> UDS or platform-specific diagnostic service<br />
+<strong>Safety relevance:</strong> Yes</p>
+<p>The interface provides diagnostic information, fault status and recovery
+commands.</p>
+</section>
+<section id="hardware-fault-interface">
+<h3><span class="section-number">5.6.3. </span>Hardware Fault Interface<a class="headerlink" href="#hardware-fault-interface" title="Link to this heading">¶</a></h3>
+<p><strong>Direction:</strong> Input<br />
+<strong>Technology:</strong> Interrupt, error status register or hardware event<br />
+<strong>Safety relevance:</strong> Yes</p>
+<p>The interface reports hardware faults to the Safety Manager.</p>
+</section>
+<section id="watchdog-interface">
+<h3><span class="section-number">5.6.4. </span>Watchdog Interface<a class="headerlink" href="#watchdog-interface" title="Link to this heading">¶</a></h3>
+<p><strong>Direction:</strong> Output<br />
+<strong>Safety relevance:</strong> Yes</p>
+<p>The interface is used to trigger reset or external fault reaction when local
+mitigation is not sufficient.</p>
+</section>
+</section>
+<section id="operational-modes">
+<h2><span class="section-number">5.7. </span>Operational Modes<a class="headerlink" href="#operational-modes" title="Link to this heading">¶</a></h2>
+<section id="startup">
+<h3><span class="section-number">5.7.1. </span>Startup<a class="headerlink" href="#startup" title="Link to this heading">¶</a></h3>
+<p>The Product Capability performs initialization, self-test, configuration
+validation and safety mechanism activation.</p>
+</section>
+<section id="normal-operation">
+<h3><span class="section-number">5.7.2. </span>Normal Operation<a class="headerlink" href="#normal-operation" title="Link to this heading">¶</a></h3>
+<p>All required safety mechanisms are active and safety-related applications are
+permitted to publish data.</p>
+</section>
+<section id="degraded-operation">
+<h3><span class="section-number">5.7.3. </span>Degraded Operation<a class="headerlink" href="#degraded-operation" title="Link to this heading">¶</a></h3>
+<p>The Product Capability provides limited functionality while maintaining the
+allocated safety goals.</p>
+</section>
+<section id="safe-state">
+<h3><span class="section-number">5.7.4. </span>Safe State<a class="headerlink" href="#safe-state" title="Link to this heading">¶</a></h3>
+<p>Potentially faulty application data is prevented from being published.
+Affected functions are disabled or isolated.</p>
+</section>
+<section id="reset-and-recovery">
+<h3><span class="section-number">5.7.5. </span>Reset and Recovery<a class="headerlink" href="#reset-and-recovery" title="Link to this heading">¶</a></h3>
+<p>The Product Capability performs a controlled restart where permitted by the
+safety concept.</p>
+</section>
+</section>
+<section id="safe-state-and-degraded-states">
+<h2><span class="section-number">5.8. </span>Safe State and Degraded States<a class="headerlink" href="#safe-state-and-degraded-states" title="Link to this heading">¶</a></h2>
+<p>The primary safe state is:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>Fail Silent
+</pre></div>
+</div>
+<p>The safe state includes:</p>
+<ul class="simple">
+<li><p>blocking external publication from faulty applications,</p></li>
+<li><p>invalidating affected outputs,</p></li>
+<li><p>recording diagnostic information,</p></li>
+<li><p>notifying the Safety Manager,</p></li>
+<li><p>initiating reset if required.</p></li>
+</ul>
+<p>A degraded state may be used only when explicitly permitted by the allocated
+Functional Safety Requirement.</p>
+</section>
+<section id="fault-containment-regions">
+<h2><span class="section-number">5.9. </span>Fault Containment Regions<a class="headerlink" href="#fault-containment-regions" title="Link to this heading">¶</a></h2>
+<p class="plantuml">
+<img src="_images/plantuml-3907c652d96db4b099922a946fa60b0b6745253c.png" alt="title Fault Containment Regions
+
+skinparam shadowing false
+
+rectangle &quot;FCR-1\nExecution Environment&quot; as FCR1
+rectangle &quot;FCR-2\nCommunication Services&quot; as FCR2
+rectangle &quot;FCR-3\nSafety Manager&quot; as FCR3
+rectangle &quot;FCR-4\nHardware Safety Services&quot; as FCR4
+rectangle &quot;FCR-5\nDiagnostic Services&quot; as FCR5
+
+FCR1 --&gt; FCR3 : Fault indication
+FCR3 --&gt; FCR2 : Communication inhibit
+FCR4 --&gt; FCR3 : Hardware fault
+FCR5 --&gt; FCR3 : Diagnostic request"/>
+</p>
+<p>The following Fault Containment Regions are defined:</p>
+<ul class="simple">
+<li><p>FCR-1: High Performance Execution Environment,</p></li>
+<li><p>FCR-2: Communication Services,</p></li>
+<li><p>FCR-3: Safety Manager,</p></li>
+<li><p>FCR-4: Hardware Safety Services,</p></li>
+<li><p>FCR-5: Diagnostic Services.</p></li>
+</ul>
+</section>
+<section id="architectural-assumptions">
+<h2><span class="section-number">5.10. </span>Architectural Assumptions<a class="headerlink" href="#architectural-assumptions" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Hardware diagnostic mechanisms are enabled.</p></li>
+<li><p>Application memory is protected.</p></li>
+<li><p>The Safety Manager is sufficiently independent.</p></li>
+<li><p>Communication can be inhibited without uncontrolled delay.</p></li>
+<li><p>Safety-related fault indications are not masked by lower-priority software.</p></li>
+<li><p>Timing sources used for supervision are trustworthy.</p></li>
+</ul>
+</section>
+<section id="review-checklist">
+<h2><span class="section-number">5.11. </span>Review Checklist<a class="headerlink" href="#review-checklist" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>[ ] Product boundary is explicit.</p></li>
+<li><p>[ ] Included and excluded elements are identified.</p></li>
+<li><p>[ ] All external interfaces are documented.</p></li>
+<li><p>[ ] Operational modes are complete.</p></li>
+<li><p>[ ] Safe state is defined.</p></li>
+<li><p>[ ] Fault Containment Regions are identified.</p></li>
+<li><p>[ ] Diagrams are consistent with the system architecture.</p></li>
+</ul>
+</section>
+</section>
+
+
+          </div>
+          
+        </div>
+      </div>
+    <div class="clearer"></div>
+  </div>
+    <div class="footer">
+      &#169;2026, Automotive Engineering Lab.
+      
+      |
+      Powered by <a href="https://www.sphinx-doc.org/">Sphinx 9.1.0</a>
+      &amp; <a href="https://alabaster.readthedocs.io">Alabaster 1.0.0</a>
+      
+      |
+      <a href="_sources/04_product_capability_overview.md.txt"
+          rel="nofollow">Page source</a>
+    </div>
+
+    
+
+    
+  </body>
+</html>

@@ -1,23 +1,107 @@
 \xpg@aux {}{english}
-\contentsline {chapter}{\numberline {1}Introduction}{1}{chapter.1}%
-\contentsline {section}{\numberline {1.1}Purpose}{1}{section.1.1}%
-\contentsline {section}{\numberline {1.2}Scope}{1}{section.1.2}%
-\contentsline {section}{\numberline {1.3}Applicable Standards}{1}{section.1.3}%
-\contentsline {section}{\numberline {1.4}Assumptions}{1}{section.1.4}%
-\contentsline {chapter}{\numberline {2}Technical Safety Architecture}{2}{chapter.2}%
-\contentsline {section}{\numberline {2.1}Architecture Overview}{2}{section.2.1}%
-\contentsline {section}{\numberline {2.2}Fault Containment Regions}{2}{section.2.2}%
-\contentsline {section}{\numberline {2.3}Safety Mechanisms}{2}{section.2.3}%
-\contentsline {chapter}{\numberline {3}Technical Safety Requirements}{3}{chapter.3}%
-\contentsline {section}{\numberline {3.1}Functional Safety Requirements}{3}{section.3.1}%
-\contentsline {section}{\numberline {3.2}Technical Safety Requirements}{3}{section.3.2}%
-\contentsline {section}{\numberline {3.3}Functional Safety Requirement List}{3}{section.3.3}%
-\contentsline {section}{\numberline {3.4}Technical Safety Requirement List}{3}{section.3.4}%
-\contentsline {chapter}{\numberline {4}Verification}{4}{chapter.4}%
-\contentsline {section}{\numberline {4.1}Verification Strategy}{4}{section.4.1}%
-\contentsline {section}{\numberline {4.2}Verification Items}{4}{section.4.2}%
-\contentsline {section}{\numberline {4.3}Verification Item List}{4}{section.4.3}%
-\contentsline {chapter}{\numberline {5}Traceability}{5}{chapter.5}%
-\contentsline {section}{\numberline {5.1}Requirement Relationships}{5}{section.5.1}%
-\contentsline {section}{\numberline {5.2}Traceability Status}{5}{section.5.2}%
-\contentsline {chapter}{\numberline {6}Generated Project Summary}{6}{chapter.6}%
+\contentsline {chapter}{\numberline {1}Document Control}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Purpose}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Document Information}{5}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Document Approval}{5}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Revision History}{5}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Version 0.1}{5}{subsection.1.4.1}%
+\contentsline {section}{\numberline {1.5}Change Log}{5}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}New Requirements}{5}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Updated Requirements}{6}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}Unchanged Requirements}{6}{subsection.1.5.3}%
+\contentsline {subsection}{\numberline {1.5.4}Deleted Requirements}{6}{subsection.1.5.4}%
+\contentsline {section}{\numberline {1.6}Distribution}{6}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Referenced Baseline}{6}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Review Checklist}{6}{section.1.8}%
+\contentsline {chapter}{\numberline {2}Introduction}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Purpose of the Document}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Scope}{7}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Intended Audience}{8}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Document Organization}{8}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Contact and Further Information}{8}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Applicable Standards}{8}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Requisite Documents}{9}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Assumptions}{9}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Review Checklist}{9}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Terminology}{10}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Abbreviations}{10}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Definitions}{10}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Product Capability}{10}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Safe State}{11}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Degraded State}{11}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Incorrect Software Execution}{11}{subsection.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.5}Fail Silent}{11}{subsection.3.2.5}%
+\contentsline {subsection}{\numberline {3.2.6}Fault Containment Region}{11}{subsection.3.2.6}%
+\contentsline {section}{\numberline {3.3}Concepts}{11}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Identification of Requirements}{11}{subsection.3.3.1}%
+\contentsline {chapter}{\numberline {4}Input Requirements}{12}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Purpose}{12}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Functional Safety Requirements}{12}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}FSR\_PC\_001 — Prevent Publication of Faulty Data}{12}{subsection.4.2.1}%
+\contentsline {section}{\numberline {4.3}External Safety Requirements}{12}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}EXT\_PC\_001 — External Watchdog Availability}{12}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}EXT\_PC\_002 — Hardware Error Reporting}{12}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}EXT\_PC\_003 — Safe Communication Support}{12}{subsection.4.3.3}%
+\contentsline {section}{\numberline {4.4}Design Constraints}{12}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Assumptions and Dependencies}{13}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}ASM\_PC\_001 — MPU Availability}{13}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}ASM\_PC\_002 — ECC Availability}{13}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}ASM\_PC\_003 — Watchdog Independence}{13}{subsection.4.5.3}%
+\contentsline {subsection}{\numberline {4.5.4}ASM\_PC\_004 — Communication Isolation}{13}{subsection.4.5.4}%
+\contentsline {subsection}{\numberline {4.5.5}ASM\_PC\_005 — Safety Manager Priority}{13}{subsection.4.5.5}%
+\contentsline {section}{\numberline {4.6}Input Requirement Summary}{13}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Review Checklist}{13}{section.4.7}%
+\contentsline {chapter}{\numberline {5}Product Capability Overview}{14}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Purpose}{14}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Product Capability Description}{14}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Product Boundary}{14}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Included Elements}{14}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Excluded Elements}{14}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}System Context}{15}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Product Decomposition}{15}{section.5.5}%
+\contentsline {section}{\numberline {5.6}External Interfaces}{15}{section.5.6}%
+\contentsline {subsection}{\numberline {5.6.1}Vehicle Communication Interface}{15}{subsection.5.6.1}%
+\contentsline {subsection}{\numberline {5.6.2}Diagnostic Interface}{16}{subsection.5.6.2}%
+\contentsline {subsection}{\numberline {5.6.3}Hardware Fault Interface}{16}{subsection.5.6.3}%
+\contentsline {subsection}{\numberline {5.6.4}Watchdog Interface}{16}{subsection.5.6.4}%
+\contentsline {section}{\numberline {5.7}Operational Modes}{16}{section.5.7}%
+\contentsline {subsection}{\numberline {5.7.1}Startup}{16}{subsection.5.7.1}%
+\contentsline {subsection}{\numberline {5.7.2}Normal Operation}{16}{subsection.5.7.2}%
+\contentsline {subsection}{\numberline {5.7.3}Degraded Operation}{16}{subsection.5.7.3}%
+\contentsline {subsection}{\numberline {5.7.4}Safe State}{16}{subsection.5.7.4}%
+\contentsline {subsection}{\numberline {5.7.5}Reset and Recovery}{16}{subsection.5.7.5}%
+\contentsline {section}{\numberline {5.8}Safe State and Degraded States}{16}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Fault Containment Regions}{17}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Architectural Assumptions}{17}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Review Checklist}{17}{section.5.11}%
+\contentsline {chapter}{\numberline {6}Input Requirement Analysis}{19}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Purpose}{19}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Requirement Interpretation}{19}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Requirement Allocation}{19}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Derived Technical Safety Needs}{20}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Timing Analysis}{20}{section.6.5}%
+\contentsline {chapter}{\numberline {7}Technical Safety Solution}{21}{chapter.7}%
+\contentsline {section}{\numberline {7.1}\{\{ REQUIREMENT\_ID \}\} — \{\{ TITLE \}\}}{21}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Purpose}{21}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Safety Architecture Overview}{21}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Element Interaction}{22}{section.7.4}%
+\contentsline {chapter}{\numberline {8}Safety Validation}{23}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Purpose}{23}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Validation Strategy}{23}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Validation Criteria}{23}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Validation Environment}{23}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Verification Items}{24}{section.8.5}%
+\contentsline {subsection}{\numberline {8.5.1}VER\_PC\_001 — Verify Incorrect Execution Detection}{24}{subsection.8.5.1}%
+\contentsline {subsection}{\numberline {8.5.2}VER\_PC\_002 — Verify Fail\sphinxhyphen {}Silent Communication}{24}{subsection.8.5.2}%
+\contentsline {subsection}{\numberline {8.5.3}VER\_PC\_003 — Verify Reset Escalation}{24}{subsection.8.5.3}%
+\contentsline {section}{\numberline {8.6}Validation Results}{25}{section.8.6}%
+\contentsline {subsection}{\numberline {8.6.1}VER\_PC\_001 Result}{25}{subsection.8.6.1}%
+\contentsline {subsection}{\numberline {8.6.2}VER\_PC\_002 Result}{25}{subsection.8.6.2}%
+\contentsline {subsection}{\numberline {8.6.3}VER\_PC\_003 Result}{25}{subsection.8.6.3}%
+\contentsline {section}{\numberline {8.7}Deviations and Open Findings}{25}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Validation Conclusion}{25}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Review Checklist}{25}{section.8.9}%
+\contentsline {chapter}{\numberline {9}Appendices}{26}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Appendix A — Traceability Matrix}{26}{section.9.1}%
+\contentsline {subsection}{\numberline {9.1.1}Functional to Technical Requirements}{26}{subsection.9.1.1}%
+\contentsline {chapter}{\numberline {10}Generated Project Summary}{27}{chapter.10}%

@@ -1,0 +1,29 @@
+title Product Capability - System Context
+
+skinparam shadowing false
+skinparam componentStyle rectangle
+
+actor Driver
+
+rectangle "Vehicle Functions" as VF
+rectangle "Product Capability" as PC
+rectangle "External Safety Manager" as ESM
+rectangle "Diagnostic Tester" as TESTER
+rectangle "Vehicle Network" as NET
+rectangle "Hardware Platform" as HW
+
+Driver --> VF : Commands
+VF --> PC : Functional requests
+PC --> VF : Safety-related outputs
+
+PC --> NET : CAN / Ethernet data
+NET --> PC : Vehicle data
+
+ESM --> PC : Supervision / reset
+PC --> ESM : Health status
+
+TESTER --> PC : Diagnostic request
+PC --> TESTER : Diagnostic response
+
+HW --> PC : Hardware errors
+PC --> HW : Reset / control
